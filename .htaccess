@@ -1,5 +1,15 @@
 DirectoryIndex index.html index.php
 
+# BEGIN Shawnee v2 cache
+# Always revalidate pages and data so browsers pick up updates right away
+<IfModule mod_headers.c>
+<FilesMatch "\.(html?|json)$">
+Header set Cache-Control "no-cache, must-revalidate"
+Header unset Expires
+</FilesMatch>
+</IfModule>
+# END Shawnee v2 cache
+
 # BEGIN Shawnee v2 redirects
 RedirectMatch 301 ^/index\.php/awards/?$ /awards.html
 RedirectMatch 301 ^/index\.php/schedule-results/?$ /schedule.html
