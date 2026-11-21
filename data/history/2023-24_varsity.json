@@ -1,0 +1,400 @@
+{
+  "schema_version": 1,
+  "season": "2023-24",
+  "season_id": "170451138",
+  "updated_at": "2026-11-21T09:13:36-05:00",
+  "derivation": "dual_bouts",
+  "derivation_note": "Varsity wrestlers = any varsity bout; weight = most varsity dual appearances.",
+  "counts": {
+    "auto": 26,
+    "total": 26,
+    "excluded": 0,
+    "full_roster": 47
+  },
+  "wrestlers": [
+    {
+      "wrestler_id": "24669218132",
+      "name": "Chris Ahrens",
+      "weight": "165",
+      "grade": "Jr.",
+      "wins": 31,
+      "losses": 9,
+      "varsity_bouts": 40,
+      "weight_counts": {
+        "150": 2,
+        "157": 9,
+        "165": 12,
+        "175": 1
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669216132",
+      "name": "Tyler Aschim",
+      "weight": "215",
+      "grade": "Sr.",
+      "wins": 6,
+      "losses": 14,
+      "varsity_bouts": 20,
+      "weight_counts": {
+        "190": 6,
+        "215": 8
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "25399109132",
+      "name": "Joseph Augusta",
+      "weight": "150",
+      "grade": "So.",
+      "wins": 0,
+      "losses": 1,
+      "varsity_bouts": 1,
+      "weight_counts": {
+        "150": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669238132",
+      "name": "Garrett Borlaug",
+      "weight": "120",
+      "grade": "So.",
+      "wins": 12,
+      "losses": 20,
+      "varsity_bouts": 32,
+      "weight_counts": {
+        "113": 5,
+        "120": 20
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669231132",
+      "name": "Sean Bradley",
+      "weight": "113",
+      "grade": "So.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "113": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "25522369132",
+      "name": "Justin Davenport",
+      "weight": "190",
+      "grade": "Jr.",
+      "wins": 1,
+      "losses": 1,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "190": 1,
+        "215": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "25522223132",
+      "name": "Mason Davenport",
+      "weight": "175",
+      "grade": "So.",
+      "wins": 0,
+      "losses": 2,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "165": 1,
+        "175": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669234132",
+      "name": "Tyler Davis",
+      "weight": "165",
+      "grade": "So.",
+      "wins": 0,
+      "losses": 5,
+      "varsity_bouts": 5,
+      "weight_counts": {
+        "157": 1,
+        "165": 4
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669226132",
+      "name": "Lucas Estevez",
+      "weight": "157",
+      "grade": "Jr.",
+      "wins": 17,
+      "losses": 13,
+      "varsity_bouts": 30,
+      "weight_counts": {
+        "157": 12,
+        "165": 7,
+        "175": 4
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669244132",
+      "name": "Mark Finelli",
+      "weight": "132",
+      "grade": "So.",
+      "wins": 14,
+      "losses": 15,
+      "varsity_bouts": 29,
+      "weight_counts": {
+        "126": 8,
+        "132": 13
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669246132",
+      "name": "Dominic Harris",
+      "weight": "150",
+      "grade": "Jr.",
+      "wins": 4,
+      "losses": 8,
+      "varsity_bouts": 12,
+      "weight_counts": {
+        "150": 11
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669217132",
+      "name": "Joseph Hart",
+      "weight": "106",
+      "grade": "Jr.",
+      "wins": 14,
+      "losses": 14,
+      "varsity_bouts": 28,
+      "weight_counts": {
+        "106": 18,
+        "113": 7
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "25399517132",
+      "name": "Michael Hart",
+      "weight": "113",
+      "grade": "Fr.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "113": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "25401987132",
+      "name": "Ryan Hoerst",
+      "weight": "132",
+      "grade": "Fr.",
+      "wins": 2,
+      "losses": 7,
+      "varsity_bouts": 9,
+      "weight_counts": {
+        "132": 5
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669213132",
+      "name": "Travis Hoskins",
+      "weight": "175",
+      "grade": "Sr.",
+      "wins": 1,
+      "losses": 0,
+      "varsity_bouts": 1,
+      "weight_counts": {
+        "175": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669214132",
+      "name": "Richard John (RJ) Hunnewell",
+      "weight": "175",
+      "grade": "Sr.",
+      "wins": 25,
+      "losses": 14,
+      "varsity_bouts": 39,
+      "weight_counts": {
+        "175": 18,
+        "190": 7
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "25402442132",
+      "name": "Jarred Kelly",
+      "weight": "285",
+      "grade": "Sr.",
+      "wins": 1,
+      "losses": 1,
+      "varsity_bouts": 2,
+      "weight_counts": {},
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "25399699132",
+      "name": "Robert Lane",
+      "weight": "190",
+      "grade": "Fr.",
+      "wins": 14,
+      "losses": 15,
+      "varsity_bouts": 29,
+      "weight_counts": {
+        "190": 11,
+        "215": 11
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669239132",
+      "name": "Joe Leto",
+      "weight": "285",
+      "grade": "So.",
+      "wins": 4,
+      "losses": 16,
+      "varsity_bouts": 20,
+      "weight_counts": {
+        "215": 3,
+        "285": 14
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669242132",
+      "name": "Jordan Segal",
+      "weight": "113",
+      "grade": "So.",
+      "wins": 39,
+      "losses": 8,
+      "varsity_bouts": 48,
+      "weight_counts": {
+        "106": 7,
+        "113": 9,
+        "120": 5
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669240132",
+      "name": "Max Shectman",
+      "weight": "126",
+      "grade": "So.",
+      "wins": 1,
+      "losses": 0,
+      "varsity_bouts": 1,
+      "weight_counts": {
+        "126": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "24669225132",
+      "name": "Luke Sherlock",
+      "weight": "126",
+      "grade": "Jr.",
+      "wins": 36,
+      "losses": 7,
+      "varsity_bouts": 43,
+      "weight_counts": {
+        "126": 15,
+        "132": 7,
+        "138": 1
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "25400054132",
+      "name": "Trevor Sieben",
+      "weight": "138",
+      "grade": "Fr.",
+      "wins": 11,
+      "losses": 20,
+      "varsity_bouts": 31,
+      "weight_counts": {
+        "138": 24
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "25400221132",
+      "name": "Max Spitznas",
+      "weight": "144",
+      "grade": "Fr.",
+      "wins": 10,
+      "losses": 21,
+      "varsity_bouts": 31,
+      "weight_counts": {
+        "144": 25
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "24669221132",
+      "name": "Brett Strohm",
+      "weight": "150",
+      "grade": "Sr.",
+      "wins": 15,
+      "losses": 6,
+      "varsity_bouts": 21,
+      "weight_counts": {
+        "150": 11,
+        "157": 3,
+        "165": 1
+      },
+      "source": "dual_bouts",
+      "starter": true
+    },
+    {
+      "wrestler_id": "25402632132",
+      "name": "Erik Sullivan",
+      "weight": "285",
+      "grade": "Jr.",
+      "wins": 2,
+      "losses": 5,
+      "varsity_bouts": 7,
+      "weight_counts": {
+        "215": 1,
+        "285": 5
+      },
+      "source": "dual_bouts",
+      "starter": false
+    }
+  ]
+}

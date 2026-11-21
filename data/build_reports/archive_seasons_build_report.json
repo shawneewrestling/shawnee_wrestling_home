@@ -1,0 +1,217 @@
+{
+  "generated_at": "2026-11-21T09:13:35-05:00",
+  "seasons": {
+    "2021-22": {
+      "full_roster": 41,
+      "graduated_seniors": 11,
+      "varsity_wrestlers": 24,
+      "starter_slots_filled": 14,
+      "stats_rows": 24,
+      "varsity_bouts": 476,
+      "bout_events": 30,
+      "jv_bouts_excluded": 46,
+      "events": 30,
+      "duals": 25,
+      "duals_with_scores": 25,
+      "panels": 30
+    },
+    "2022-23": {
+      "full_roster": 55,
+      "graduated_seniors": 8,
+      "varsity_wrestlers": 26,
+      "starter_slots_filled": 14,
+      "stats_rows": 26,
+      "varsity_bouts": 525,
+      "bout_events": 32,
+      "jv_bouts_excluded": 2,
+      "events": 32,
+      "duals": 26,
+      "duals_with_scores": 26,
+      "panels": 32
+    },
+    "2023-24": {
+      "full_roster": 47,
+      "graduated_seniors": 6,
+      "varsity_wrestlers": 26,
+      "starter_slots_filled": 14,
+      "stats_rows": 26,
+      "varsity_bouts": 487,
+      "bout_events": 32,
+      "jv_bouts_excluded": 0,
+      "events": 33,
+      "duals": 25,
+      "duals_with_scores": 25,
+      "panels": 32
+    },
+    "2024-25": {
+      "full_roster": 54,
+      "graduated_seniors": 9,
+      "varsity_wrestlers": 28,
+      "starter_slots_filled": 14,
+      "stats_rows": 28,
+      "varsity_bouts": 497,
+      "bout_events": 33,
+      "jv_bouts_excluded": 45,
+      "events": 33,
+      "duals": 26,
+      "duals_with_scores": 26,
+      "panels": 33
+    }
+  },
+  "record_mismatch": [
+    {
+      "season": "2021-22",
+      "name": "Chris Ahrens",
+      "sheet": "26-10",
+      "tw_varsity": "26-11",
+      "kept": "sheet record",
+      "team_points": 85
+    },
+    {
+      "season": "2021-22",
+      "name": "Jackson Harris",
+      "sheet": "17-6",
+      "tw_varsity": "18-9",
+      "kept": "sheet record",
+      "team_points": 63
+    },
+    {
+      "season": "2022-23",
+      "name": "Tyler Aschim",
+      "sheet": "8-20",
+      "tw_varsity": "7-20",
+      "kept": "sheet record",
+      "team_points": -61
+    },
+    {
+      "season": "2022-23",
+      "name": "Alexander Kokolis",
+      "sheet": "12-18",
+      "tw_varsity": "15-23",
+      "kept": "sheet record",
+      "team_points": -10
+    },
+    {
+      "season": "2023-24",
+      "name": "Jordan Segal",
+      "sheet": "39-8",
+      "tw_varsity": "39-9",
+      "kept": "sheet record",
+      "team_points": 153
+    }
+  ],
+  "stats_added": [
+    {
+      "season": "2022-23",
+      "name": "Joe Leto",
+      "record": "2-1",
+      "team_points": 6
+    },
+    {
+      "season": "2024-25",
+      "name": "Collin McHugh",
+      "record": "5-20",
+      "team_points": -81
+    },
+    {
+      "season": "2024-25",
+      "name": "William (Liam) McSorley",
+      "record": "9-21",
+      "team_points": -67
+    },
+    {
+      "season": "2024-25",
+      "name": "Rowan Nix",
+      "record": "0-1",
+      "team_points": -4
+    },
+    {
+      "season": "2024-25",
+      "name": "Andrik Orenyo",
+      "record": "0-2",
+      "team_points": -12
+    },
+    {
+      "season": "2024-25",
+      "name": "Erik Sullivan",
+      "record": "0-7",
+      "team_points": -42
+    }
+  ],
+  "stats_unmatched_to_tw": [],
+  "stats_changes": {
+    "2021-22": 24,
+    "2022-23": 25,
+    "2023-24": 26,
+    "2024-25": 9
+  },
+  "unmatched_nj_duals": [],
+  "unmatched_nj_events": [
+    {
+      "season": "2023-24",
+      "date": "2023-12-16",
+      "event": "Robin Leff Tournament"
+    }
+  ],
+  "unmatched_tw_duals": [],
+  "events_added": {
+    "2021-22": [
+      "Beast of the East 2021",
+      "Robin Leff Tournament 2021"
+    ],
+    "2022-23": [
+      "Beast of the East 2022"
+    ],
+    "2023-24": [
+      "Beast of the East 2023"
+    ],
+    "2024-25": [
+      "Beast of the East 2024",
+      "Escape The Rock"
+    ]
+  },
+  "dual_score_checks": [
+    {
+      "season": "2021-22",
+      "date": "2022-01-22",
+      "opponent": "Toms River East",
+      "site_score": "45-22 W",
+      "tw_bout_sum": "48-19 W"
+    },
+    {
+      "season": "2022-23",
+      "date": "2023-01-07",
+      "opponent": "Seneca",
+      "site_score": "23-45 L",
+      "tw_bout_sum": "24-45 L"
+    },
+    {
+      "season": "2022-23",
+      "date": "2023-01-21",
+      "opponent": "Toms River East",
+      "site_score": "42-27 W",
+      "tw_bout_sum": "45-27 W"
+    },
+    {
+      "season": "2023-24",
+      "date": "2024-01-27",
+      "opponent": "Cranford",
+      "site_score": "35-40 L",
+      "tw_bout_sum": "35-34 W"
+    },
+    {
+      "season": "2023-24",
+      "date": "2024-02-03",
+      "opponent": "Cinnaminson",
+      "site_score": "36-27 W",
+      "tw_bout_sum": "37-21 W"
+    },
+    {
+      "season": "2023-24",
+      "date": "2024-02-03",
+      "opponent": "Collingswood",
+      "site_score": "44-30 W",
+      "tw_bout_sum": "38-36 W"
+    }
+  ]
+}

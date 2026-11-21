@@ -1,0 +1,795 @@
+{
+  "schema_version": 1,
+  "season": "2024-25",
+  "title": "2024-2025 Season",
+  "count": 54,
+  "graduated_count": 9,
+  "wrestlers": [
+    {
+      "wrestler_id": "29798020132",
+      "name": "Jordan Segal",
+      "grade": "Jr.",
+      "roster_weight": "106",
+      "weights_wrestled": [
+        "106",
+        "113",
+        "120"
+      ],
+      "wins": 6,
+      "losses": 1,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-112-of-17-XL-300x300.jpg",
+      "player_page": "players/jordan-segal-201132.html",
+      "graduated": false,
+      "search_text": "jordan segal jr. 106 113 120"
+    },
+    {
+      "wrestler_id": "29798005132",
+      "name": "Joseph Hart",
+      "grade": "Sr.",
+      "roster_weight": "113",
+      "weights_wrestled": [
+        "106",
+        "113"
+      ],
+      "wins": 19,
+      "losses": 11,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2023/12/boys-wrestling-group-and-ind-shots-6-of-22-300x300.jpg",
+      "player_page": "players/joseph-hart-8e69d7.html",
+      "graduated": true,
+      "search_text": "joseph hart sr. 106 113"
+    },
+    {
+      "wrestler_id": "30494366132",
+      "name": "Matt Hart",
+      "grade": "Fr.",
+      "roster_weight": "106",
+      "weights_wrestled": [
+        "106"
+      ],
+      "wins": 2,
+      "losses": 2,
+      "photo": null,
+      "player_page": "players/matt-hart-125132.html",
+      "graduated": false,
+      "search_text": "matt hart fr. 106"
+    },
+    {
+      "wrestler_id": "30287443132",
+      "name": "Anthony Blahut",
+      "grade": "Fr.",
+      "roster_weight": "106",
+      "weights_wrestled": [
+        "113"
+      ],
+      "wins": 0,
+      "losses": 3,
+      "photo": null,
+      "player_page": "players/anthony-blahut-113132.html",
+      "graduated": false,
+      "search_text": "anthony blahut fr. 113"
+    },
+    {
+      "wrestler_id": "29798011132",
+      "name": "Joshua Posner",
+      "grade": "Sr.",
+      "roster_weight": "113",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": true,
+      "search_text": "joshua posner sr. 113"
+    },
+    {
+      "wrestler_id": "29798014132",
+      "name": "Sean Bradley",
+      "grade": "Jr.",
+      "roster_weight": "113",
+      "weights_wrestled": [
+        "113",
+        "120"
+      ],
+      "wins": 12,
+      "losses": 13,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-102-of-17-XL-300x300.jpg",
+      "player_page": "players/sean-bradley-197132.html",
+      "graduated": false,
+      "search_text": "sean bradley jr. 113 120"
+    },
+    {
+      "wrestler_id": "30290059132",
+      "name": "Chase Madison",
+      "grade": "Fr.",
+      "roster_weight": "120",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "chase madison fr. 120"
+    },
+    {
+      "wrestler_id": "30623195132",
+      "name": "Cooper Stauss",
+      "grade": "Fr.",
+      "roster_weight": "120",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/cooper-stauss-128132.html",
+      "graduated": false,
+      "search_text": "cooper stauss fr. 120"
+    },
+    {
+      "wrestler_id": "29798016132",
+      "name": "Garrett Borlaug",
+      "grade": "Jr.",
+      "roster_weight": "126",
+      "weights_wrestled": [
+        "120",
+        "126"
+      ],
+      "wins": 14,
+      "losses": 16,
+      "photo": "assets/img/roster/garrett-borlaug.jpg",
+      "player_page": "players/garrett-borlaug-199132.html",
+      "graduated": false,
+      "search_text": "garrett borlaug jr. 120 126"
+    },
+    {
+      "wrestler_id": "30287846132",
+      "name": "Jadiel Esquivel",
+      "grade": "Fr.",
+      "roster_weight": "120",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/jadiel-esquivel-114132.html",
+      "graduated": false,
+      "search_text": "jadiel esquivel fr. 120"
+    },
+    {
+      "wrestler_id": "30622800132",
+      "name": "Landon Caffery",
+      "grade": "Fr.",
+      "roster_weight": "120",
+      "weights_wrestled": [
+        "120"
+      ],
+      "wins": 0,
+      "losses": 2,
+      "photo": null,
+      "player_page": "players/landon-caffery-126132.html",
+      "graduated": false,
+      "search_text": "landon caffery fr. 120"
+    },
+    {
+      "wrestler_id": "30290481132",
+      "name": "Leeland Rogers",
+      "grade": "Fr.",
+      "roster_weight": "132",
+      "weights_wrestled": [
+        "120",
+        "126",
+        "132"
+      ],
+      "wins": 21,
+      "losses": 14,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-104-of-17-XL-300x300.jpg",
+      "player_page": "players/leeland-rogers-121132.html",
+      "graduated": false,
+      "search_text": "leeland rogers fr. 120 126 132"
+    },
+    {
+      "wrestler_id": "30288219132",
+      "name": "Daniel Hill",
+      "grade": "Fr.",
+      "roster_weight": "126",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "daniel hill fr. 126"
+    },
+    {
+      "wrestler_id": "30290797132",
+      "name": "Millen Mowry",
+      "grade": "Fr.",
+      "roster_weight": "126",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "millen mowry fr. 126"
+    },
+    {
+      "wrestler_id": "29798036132",
+      "name": "Nathan Hunnewell",
+      "grade": "So.",
+      "roster_weight": "132",
+      "weights_wrestled": [
+        "126",
+        "132"
+      ],
+      "wins": 0,
+      "losses": 4,
+      "photo": null,
+      "player_page": "players/nathan-hunnewell-111132.html",
+      "graduated": false,
+      "search_text": "nathan hunnewell so. 126 132"
+    },
+    {
+      "wrestler_id": "29798038132",
+      "name": "Rhys Pritchard",
+      "grade": "So.",
+      "roster_weight": "126",
+      "weights_wrestled": [
+        "126"
+      ],
+      "wins": 0,
+      "losses": 2,
+      "photo": null,
+      "player_page": "players/rhys-pritchard-112132.html",
+      "graduated": false,
+      "search_text": "rhys pritchard so. 126"
+    },
+    {
+      "wrestler_id": "30290357132",
+      "name": "Gabriel Muse",
+      "grade": "Fr.",
+      "roster_weight": "132",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "gabriel muse fr. 132"
+    },
+    {
+      "wrestler_id": "29798009132",
+      "name": "Luke Sherlock",
+      "grade": "Sr.",
+      "roster_weight": "132",
+      "weights_wrestled": [
+        "132",
+        "138"
+      ],
+      "wins": 12,
+      "losses": 3,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-116-of-17-XL-300x300.jpg",
+      "player_page": "players/luke-sherlock-7859c5.html",
+      "graduated": true,
+      "search_text": "luke sherlock sr. 132 138"
+    },
+    {
+      "wrestler_id": "29798026132",
+      "name": "Michael Hart",
+      "grade": "So.",
+      "roster_weight": "132",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/michael-hart-105132.html",
+      "graduated": false,
+      "search_text": "michael hart so. 132"
+    },
+    {
+      "wrestler_id": "30290220132",
+      "name": "Owen Siena",
+      "grade": "Fr.",
+      "roster_weight": "132",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/owen-siena-120132.html",
+      "graduated": false,
+      "search_text": "owen siena fr. 132"
+    },
+    {
+      "wrestler_id": "29798035132",
+      "name": "Ryan Hoerst",
+      "grade": "So.",
+      "roster_weight": "138",
+      "weights_wrestled": [
+        "132",
+        "138"
+      ],
+      "wins": 11,
+      "losses": 19,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-111-of-17-XL-300x300.jpg",
+      "player_page": "players/ryan-hoerst-110132.html",
+      "graduated": false,
+      "search_text": "ryan hoerst so. 132 138"
+    },
+    {
+      "wrestler_id": "30623322132",
+      "name": "Thomas Cox",
+      "grade": "Fr.",
+      "roster_weight": "132",
+      "weights_wrestled": [
+        "132"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "photo": null,
+      "player_page": "players/thomas-cox-74e6c2.html",
+      "graduated": false,
+      "search_text": "thomas cox fr. 132"
+    },
+    {
+      "wrestler_id": "30288813132",
+      "name": "Brian Reice",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/brian-reice-118132.html",
+      "graduated": false,
+      "search_text": "brian reice fr. 138"
+    },
+    {
+      "wrestler_id": "30622894132",
+      "name": "Jack Caldwell",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/jack-caldwell-127132.html",
+      "graduated": false,
+      "search_text": "jack caldwell fr. 138"
+    },
+    {
+      "wrestler_id": "29798018132",
+      "name": "Max Shectman",
+      "grade": "Jr.",
+      "roster_weight": "138",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/max-shectman-200132.html",
+      "graduated": false,
+      "search_text": "max shectman jr. 138"
+    },
+    {
+      "wrestler_id": "30289687132",
+      "name": "Oleksandr (Sasha) Yurovskyi",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "weights_wrestled": [
+        "138",
+        "144"
+      ],
+      "wins": 10,
+      "losses": 15,
+      "photo": "assets/img/roster/oleksandr-sasha-yurovskyi.jpg",
+      "player_page": "players/oleksandr-sasha-yurovskyi-119132.html",
+      "graduated": false,
+      "search_text": "oleksandr (sasha) yurovskyi fr. 138 144"
+    },
+    {
+      "wrestler_id": "29798030132",
+      "name": "Trevor Sieben",
+      "grade": "So.",
+      "roster_weight": "150",
+      "weights_wrestled": [
+        "138",
+        "144"
+      ],
+      "wins": 18,
+      "losses": 17,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2023/12/boys-wrestling-group-and-ind-shots-9-of-22-300x300.jpg",
+      "player_page": "players/trevor-sieben-108132.html",
+      "graduated": false,
+      "search_text": "trevor sieben so. 138 144"
+    },
+    {
+      "wrestler_id": "29798029132",
+      "name": "Alexander Pulaski",
+      "grade": "Jr.",
+      "roster_weight": "144",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "alexander pulaski jr. 144"
+    },
+    {
+      "wrestler_id": "30286891132",
+      "name": "Bradley Wade",
+      "grade": "Fr.",
+      "roster_weight": "144",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "bradley wade fr. 144"
+    },
+    {
+      "wrestler_id": "30292803132",
+      "name": "Brennan Potter",
+      "grade": "So.",
+      "roster_weight": "144",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "brennan potter so. 144"
+    },
+    {
+      "wrestler_id": "30293264132",
+      "name": "Colin Dowd",
+      "grade": "Jr.",
+      "roster_weight": "144",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/colin-dowd-232132.html",
+      "graduated": false,
+      "search_text": "colin dowd jr. 144"
+    },
+    {
+      "wrestler_id": "30293485132",
+      "name": "Jackson Artman",
+      "grade": "Jr.",
+      "roster_weight": "144",
+      "weights_wrestled": [
+        "144"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "photo": null,
+      "player_page": "players/jackson-artman-5dc122.html",
+      "graduated": false,
+      "search_text": "jackson artman jr. 144"
+    },
+    {
+      "wrestler_id": "30292416132",
+      "name": "Ashton Hayden",
+      "grade": "So.",
+      "roster_weight": "150",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/ashton-hayden-123132.html",
+      "graduated": false,
+      "search_text": "ashton hayden so. 150"
+    },
+    {
+      "wrestler_id": "29798006132",
+      "name": "Chris Ahrens",
+      "grade": "Sr.",
+      "roster_weight": "157",
+      "weights_wrestled": [
+        "150",
+        "152",
+        "157",
+        "165",
+        "175"
+      ],
+      "wins": 32,
+      "losses": 10,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-100-of-17-XL-300x300.jpg",
+      "player_page": "players/chris-ahrens-fa070a.html",
+      "graduated": true,
+      "search_text": "chris ahrens sr. 150 152 157 165 175"
+    },
+    {
+      "wrestler_id": "29798025132",
+      "name": "Joseph Augusta",
+      "grade": "Jr.",
+      "roster_weight": "157",
+      "weights_wrestled": [
+        "150",
+        "157"
+      ],
+      "wins": 4,
+      "losses": 9,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-108-of-17-XL-300x300.jpg",
+      "player_page": "players/joseph-augusta-202132.html",
+      "graduated": false,
+      "search_text": "joseph augusta jr. 150 157"
+    },
+    {
+      "wrestler_id": "29798015132",
+      "name": "Tyler Davis",
+      "grade": "Jr.",
+      "roster_weight": "165",
+      "weights_wrestled": [
+        "150",
+        "157",
+        "165"
+      ],
+      "wins": 7,
+      "losses": 15,
+      "photo": null,
+      "player_page": "players/tyler-davis-198132.html",
+      "graduated": false,
+      "search_text": "tyler davis jr. 150 157 165"
+    },
+    {
+      "wrestler_id": "30970747132",
+      "name": "Tyler Nickles",
+      "grade": "Jr.",
+      "roster_weight": "150",
+      "weights_wrestled": [
+        "150",
+        "157"
+      ],
+      "wins": 1,
+      "losses": 1,
+      "photo": null,
+      "player_page": "players/tyler-nickles-d18325.html",
+      "graduated": false,
+      "search_text": "tyler nickles jr. 150 157"
+    },
+    {
+      "wrestler_id": "30292564132",
+      "name": "Cohen Houck",
+      "grade": "So.",
+      "roster_weight": "157",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "cohen houck so. 157"
+    },
+    {
+      "wrestler_id": "29798010132",
+      "name": "Lucas Estevez",
+      "grade": "Sr.",
+      "roster_weight": "165",
+      "weights_wrestled": [
+        "157",
+        "165"
+      ],
+      "wins": 20,
+      "losses": 14,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2023/12/boys-wrestling-group-and-ind-shots-13-of-22-300x300.jpg",
+      "player_page": "players/lucas-estevez-5fbc2d.html",
+      "graduated": true,
+      "search_text": "lucas estevez sr. 157 165"
+    },
+    {
+      "wrestler_id": "30294011132",
+      "name": "Edward `EJ` Marquart",
+      "grade": "Sr.",
+      "roster_weight": "165",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": true,
+      "search_text": "edward `ej` marquart sr. 165"
+    },
+    {
+      "wrestler_id": "30288006132",
+      "name": "Andrik Orenyo",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "weights_wrestled": [
+        "175",
+        "190"
+      ],
+      "wins": 0,
+      "losses": 2,
+      "photo": null,
+      "player_page": "players/andrik-orenyo-115132.html",
+      "graduated": false,
+      "search_text": "andrik orenyo fr. 175 190"
+    },
+    {
+      "wrestler_id": "29798023132",
+      "name": "Dominic Harris",
+      "grade": "Sr.",
+      "roster_weight": "190",
+      "weights_wrestled": [
+        "175",
+        "190",
+        "215"
+      ],
+      "wins": 17,
+      "losses": 17,
+      "photo": null,
+      "player_page": "players/dominic-harris-d7584f.html",
+      "graduated": true,
+      "search_text": "dominic harris sr. 175 190 215"
+    },
+    {
+      "wrestler_id": "30288423132",
+      "name": "Jacobs Rodriguez",
+      "grade": "Fr.",
+      "roster_weight": "175",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/jacobs-rodriguez-116132.html",
+      "graduated": false,
+      "search_text": "jacobs rodriguez fr. 175"
+    },
+    {
+      "wrestler_id": "29798032132",
+      "name": "Max Spitznas",
+      "grade": "So.",
+      "roster_weight": "175",
+      "weights_wrestled": [
+        "175",
+        "190"
+      ],
+      "wins": 16,
+      "losses": 17,
+      "photo": "assets/img/roster/max-spitznas.jpg",
+      "player_page": "players/max-spitznas-109132.html",
+      "graduated": false,
+      "search_text": "max spitznas so. 175 190"
+    },
+    {
+      "wrestler_id": "30290552132",
+      "name": "Eli Sauler",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/eli-sauler-122132.html",
+      "graduated": false,
+      "search_text": "eli sauler fr. 190"
+    },
+    {
+      "wrestler_id": "30288682132",
+      "name": "Rowan Nix",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "weights_wrestled": [
+        "190"
+      ],
+      "wins": 0,
+      "losses": 1,
+      "photo": null,
+      "player_page": "players/rowan-nix-117132.html",
+      "graduated": false,
+      "search_text": "rowan nix fr. 190"
+    },
+    {
+      "wrestler_id": "29798008132",
+      "name": "Chris Zizzamia",
+      "grade": "Sr.",
+      "roster_weight": "215",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": true,
+      "search_text": "chris zizzamia sr. 215"
+    },
+    {
+      "wrestler_id": "30292708132",
+      "name": "Collin McHugh",
+      "grade": "So.",
+      "roster_weight": "285",
+      "weights_wrestled": [
+        "215",
+        "285"
+      ],
+      "wins": 5,
+      "losses": 20,
+      "photo": "assets/img/roster/collin-mchugh.jpg",
+      "player_page": "players/collin-mchugh-124132.html",
+      "graduated": false,
+      "search_text": "collin mchugh so. 215 285"
+    },
+    {
+      "wrestler_id": "29798039132",
+      "name": "Erik Sullivan",
+      "grade": "Sr.",
+      "roster_weight": "215",
+      "weights_wrestled": [
+        "215",
+        "285"
+      ],
+      "wins": 0,
+      "losses": 7,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-110-of-17-XL-300x300.jpg",
+      "player_page": "players/erik-sullivan-28ecfa.html",
+      "graduated": true,
+      "search_text": "erik sullivan sr. 215 285"
+    },
+    {
+      "wrestler_id": "29798017132",
+      "name": "Joe Leto",
+      "grade": "Jr.",
+      "roster_weight": "215",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/joe-leto-4395f4.html",
+      "graduated": false,
+      "search_text": "joe leto jr. 215"
+    },
+    {
+      "wrestler_id": "30288554132",
+      "name": "Jose Quinonez Vasquez",
+      "grade": "Fr.",
+      "roster_weight": "215",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "jose quinonez vasquez fr. 215"
+    },
+    {
+      "wrestler_id": "29798027132",
+      "name": "Robert Lane",
+      "grade": "So.",
+      "roster_weight": "215",
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/robert-lane-106132.html",
+      "graduated": false,
+      "search_text": "robert lane so. 215"
+    },
+    {
+      "wrestler_id": "29798028132",
+      "name": "William (Liam) McSorley",
+      "grade": "So.",
+      "roster_weight": "285",
+      "weights_wrestled": [
+        "215",
+        "285"
+      ],
+      "wins": 9,
+      "losses": 21,
+      "photo": "assets/img/roster/william-liam-mcsorley.jpg",
+      "player_page": "players/william-liam-mcsorley-107132.html",
+      "graduated": false,
+      "search_text": "william (liam) mcsorley so. 215 285"
+    },
+    {
+      "wrestler_id": "34932212132",
+      "name": "test test",
+      "grade": "Fr.",
+      "roster_weight": null,
+      "weights_wrestled": [],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": null,
+      "graduated": false,
+      "search_text": "test test fr."
+    }
+  ]
+}

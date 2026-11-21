@@ -1,0 +1,330 @@
+{
+  "schema_version": 1,
+  "season": "2021-22",
+  "title": "2021-2022 Season",
+  "updated_at": "2026-11-21T09:13:35-05:00",
+  "weight_classes": [
+    "106",
+    "113",
+    "120",
+    "126",
+    "132",
+    "138",
+    "144",
+    "150",
+    "157",
+    "165",
+    "175",
+    "190",
+    "215",
+    "285"
+  ],
+  "derivation": "dual_bouts",
+  "derivation_note": "Most varsity dual appearances per NJSIAA weight.",
+  "counts": {
+    "filled": 14,
+    "vacant": 0,
+    "weight_classes": 14,
+    "full_roster": 41
+  },
+  "slots": [
+    {
+      "assigned_weight": "106",
+      "vacant": false,
+      "wrestler_id": "17108376132",
+      "name": "Ethan Staples",
+      "grade": "Jr.",
+      "wins": 30,
+      "losses": 7,
+      "photo": null,
+      "player_page": "players/ethan-staples-9e7fe3.html",
+      "prestige_points": 50,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 73,
+      "career_losses": 19,
+      "seasons_on_record": 3,
+      "weights_wrestled": [
+        "106",
+        "113"
+      ]
+    },
+    {
+      "assigned_weight": "113",
+      "vacant": false,
+      "wrestler_id": "17108418132",
+      "name": "Luke Sherlock",
+      "grade": "Fr.",
+      "wins": 30,
+      "losses": 6,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-116-of-17-XL-300x300.jpg",
+      "player_page": "players/luke-sherlock-7859c5.html",
+      "prestige_points": 90,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 115,
+      "career_losses": 23,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "106",
+        "113"
+      ]
+    },
+    {
+      "assigned_weight": "120",
+      "vacant": false,
+      "wrestler_id": "16730444132",
+      "name": "Brett Balzan",
+      "grade": "Jr.",
+      "wins": 24,
+      "losses": 15,
+      "photo": null,
+      "player_page": "players/brett-balzan-fe32a2.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 57,
+      "career_losses": 29,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "120",
+        "126"
+      ]
+    },
+    {
+      "assigned_weight": "126",
+      "vacant": false,
+      "wrestler_id": "16730428132",
+      "name": "Nick Cottone",
+      "grade": "Sr.",
+      "wins": 35,
+      "losses": 6,
+      "photo": null,
+      "player_page": "players/nick-cottone-431bad.html",
+      "prestige_points": 70,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 104,
+      "career_losses": 31,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "126",
+        "132"
+      ]
+    },
+    {
+      "assigned_weight": "132",
+      "vacant": false,
+      "wrestler_id": "16730430132",
+      "name": "Anthony Duarte",
+      "grade": "Sr.",
+      "wins": 27,
+      "losses": 6,
+      "photo": null,
+      "player_page": "players/anthony-duarte-d04a14.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 66,
+      "career_losses": 33,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "132",
+        "138",
+        "144"
+      ]
+    },
+    {
+      "assigned_weight": "138",
+      "vacant": false,
+      "wrestler_id": "16730432132",
+      "name": "Jake Hastings",
+      "grade": "Sr.",
+      "wins": 28,
+      "losses": 7,
+      "photo": null,
+      "player_page": "players/jake-hastings-7f92d7.html",
+      "prestige_points": 75,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 93,
+      "career_losses": 33,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "132",
+        "138",
+        "144"
+      ]
+    },
+    {
+      "assigned_weight": "144",
+      "vacant": false,
+      "wrestler_id": "17003881132",
+      "name": "Chris Ahrens",
+      "grade": "Fr.",
+      "wins": 26,
+      "losses": 10,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-100-of-17-XL-300x300.jpg",
+      "player_page": "players/chris-ahrens-fa070a.html",
+      "prestige_points": 80,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 115,
+      "career_losses": 36,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "138",
+        "144",
+        "150"
+      ]
+    },
+    {
+      "assigned_weight": "150",
+      "vacant": false,
+      "wrestler_id": "16730449132",
+      "name": "Richard John (RJ) Hunnewell",
+      "grade": "So.",
+      "wins": 10,
+      "losses": 17,
+      "photo": null,
+      "player_page": "players/rj-hunnewell-b6f027.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": false,
+      "career_wins": 2,
+      "career_losses": 6,
+      "seasons_on_record": 1,
+      "weights_wrestled": [
+        "150",
+        "157",
+        "165"
+      ]
+    },
+    {
+      "assigned_weight": "157",
+      "vacant": false,
+      "wrestler_id": "16730452132",
+      "name": "Matthew Quinn",
+      "grade": "Jr.",
+      "wins": 15,
+      "losses": 12,
+      "photo": null,
+      "player_page": "players/matthew-quinn-8c7564.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 36,
+      "career_losses": 20,
+      "seasons_on_record": 2,
+      "weights_wrestled": [
+        "150",
+        "157",
+        "165"
+      ]
+    },
+    {
+      "assigned_weight": "165",
+      "vacant": false,
+      "wrestler_id": "16730434132",
+      "name": "Maximilian Germain",
+      "grade": "Sr.",
+      "wins": 11,
+      "losses": 18,
+      "photo": null,
+      "player_page": "players/maximilian-germain-18060c.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": false,
+      "career_wins": 11,
+      "career_losses": 18,
+      "seasons_on_record": 1,
+      "weights_wrestled": [
+        "165",
+        "175"
+      ]
+    },
+    {
+      "assigned_weight": "175",
+      "vacant": false,
+      "wrestler_id": "16730431132",
+      "name": "Jay Stokes",
+      "grade": "Sr.",
+      "wins": 26,
+      "losses": 9,
+      "photo": null,
+      "player_page": "players/jay-stokes-3d0c1e.html",
+      "prestige_points": 65,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 41,
+      "career_losses": 34,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "175",
+        "190",
+        "215"
+      ]
+    },
+    {
+      "assigned_weight": "190",
+      "vacant": false,
+      "wrestler_id": "16730439132",
+      "name": "Dylan Feimer",
+      "grade": "Sr.",
+      "wins": 8,
+      "losses": 14,
+      "photo": null,
+      "player_page": "players/dylan-feimer-38d39a.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 23,
+      "career_losses": 34,
+      "seasons_on_record": 2,
+      "weights_wrestled": [
+        "190",
+        "215"
+      ]
+    },
+    {
+      "assigned_weight": "215",
+      "vacant": false,
+      "wrestler_id": "16730445132",
+      "name": "Jackson Harris",
+      "grade": "Jr.",
+      "wins": 17,
+      "losses": 6,
+      "photo": null,
+      "player_page": "players/jackson-harris-176642.html",
+      "prestige_points": 40,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 70,
+      "career_losses": 36,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "215"
+      ]
+    },
+    {
+      "assigned_weight": "285",
+      "vacant": false,
+      "wrestler_id": "16730433132",
+      "name": "Nathaniel Alvarado",
+      "grade": "Sr.",
+      "wins": 15,
+      "losses": 11,
+      "photo": null,
+      "player_page": "players/nathaniel-alvarado-1c30d8.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": false,
+      "career_wins": 15,
+      "career_losses": 11,
+      "seasons_on_record": 1,
+      "weights_wrestled": [
+        "285"
+      ]
+    }
+  ]
+}

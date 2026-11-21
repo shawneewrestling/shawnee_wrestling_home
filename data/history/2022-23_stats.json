@@ -2,10 +2,10 @@
   "schema_version": 1,
   "season": "2022-23",
   "title": "2022-2023 Season",
-  "generated_at": "2026-11-01T20:06:31-05:00",
+  "generated_at": "2026-11-21T09:13:35-05:00",
   "source": "sheet:2022-23",
   "has_breakdown": true,
-  "count": 25,
+  "count": 26,
   "wrestlers": [
     {
       "name": "Luke Sherlock",
@@ -13,10 +13,10 @@
       "loss": 7,
       "wins": 37,
       "losses": 7,
-      "weight": "120 / 126 / 113",
-      "weights": "120 / 126 / 113",
-      "grade": null,
-      "team_points": 171,
+      "weight": "113 / 120 / 126",
+      "weights": "113 / 120 / 126",
+      "grade": "So.",
+      "team_points": 176,
       "advancement": null,
       "w_fall": 18,
       "w_tech": 1,
@@ -37,7 +37,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 18,
-      "player_page": "players/luke-sherlock-7859c5.html"
+      "player_page": "players/luke-sherlock-7859c5.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Ethan Staples",
@@ -47,8 +49,8 @@
       "losses": 10,
       "weight": "113 / 120 / 126",
       "weights": "113 / 120 / 126",
-      "grade": null,
-      "team_points": 117,
+      "grade": "Sr.",
+      "team_points": 113,
       "advancement": null,
       "w_fall": 8,
       "w_tech": 3,
@@ -65,11 +67,13 @@
       "l_dec": 3,
       "l_sv": 0,
       "l_tb": 0,
-      "l_inj": 0,
+      "l_inj": 1,
       "l_dq": 0,
-      "l_ff": 0,
+      "l_ff": 1,
       "pins": 8,
-      "player_page": "players/ethan-staples-9e7fe3.html"
+      "player_page": "players/ethan-staples-9e7fe3.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Jordan Segal",
@@ -79,8 +83,8 @@
       "losses": 9,
       "weight": "106 / 113",
       "weights": "106 / 113",
-      "grade": null,
-      "team_points": 118,
+      "grade": "Fr.",
+      "team_points": 123,
       "advancement": null,
       "w_fall": 10,
       "w_tech": 4,
@@ -99,9 +103,11 @@
       "l_tb": 0,
       "l_inj": 0,
       "l_dq": 0,
-      "l_ff": 0,
+      "l_ff": 1,
       "pins": 10,
-      "player_page": "players/jordan-segal-201132.html"
+      "player_page": "players/jordan-segal-201132.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Jackson Harris",
@@ -111,8 +117,8 @@
       "losses": 11,
       "weight": "285",
       "weights": "285",
-      "grade": null,
-      "team_points": 135,
+      "grade": "Sr.",
+      "team_points": 144,
       "advancement": null,
       "w_fall": 28,
       "w_tech": 0,
@@ -133,7 +139,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 28,
-      "player_page": "players/jackson-harris-176642.html"
+      "player_page": "players/jackson-harris-176642.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Chris Ahrens",
@@ -141,10 +149,10 @@
       "loss": 7,
       "wins": 26,
       "losses": 7,
-      "weight": "144 / 150 / 138",
-      "weights": "144 / 150 / 138",
-      "grade": null,
-      "team_points": 96,
+      "weight": "138 / 144 / 150",
+      "weights": "138 / 144 / 150",
+      "grade": "So.",
+      "team_points": 106,
       "advancement": null,
       "w_fall": 15,
       "w_tech": 0,
@@ -165,7 +173,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 15,
-      "player_page": "players/chris-ahrens-fa070a.html"
+      "player_page": "players/chris-ahrens-fa070a.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Brett Balzan",
@@ -175,8 +185,8 @@
       "losses": 11,
       "weight": "126 / 132",
       "weights": "126 / 132",
-      "grade": null,
-      "team_points": 55,
+      "grade": "Sr.",
+      "team_points": 65,
       "advancement": null,
       "w_fall": 4,
       "w_tech": 1,
@@ -197,7 +207,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 4,
-      "player_page": "players/brett-balzan-fe32a2.html"
+      "player_page": "players/brett-balzan-fe32a2.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Richard John (RJ) Hunnewell",
@@ -207,8 +219,8 @@
       "losses": 14,
       "weight": "165 / 175 / 190",
       "weights": "165 / 175 / 190",
-      "grade": null,
-      "team_points": 54,
+      "grade": "Jr.",
+      "team_points": 70,
       "advancement": null,
       "w_fall": 12,
       "w_tech": 0,
@@ -229,7 +241,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 12,
-      "player_page": null
+      "player_page": "players/rj-hunnewell-b6f027.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Matthew Quinn",
@@ -237,10 +251,10 @@
       "loss": 8,
       "wins": 21,
       "losses": 8,
-      "weight": "150 / 157 / 144",
-      "weights": "150 / 157 / 144",
-      "grade": null,
-      "team_points": 63,
+      "weight": "144 / 150 / 157",
+      "weights": "144 / 150 / 157",
+      "grade": "Sr.",
+      "team_points": 65,
       "advancement": null,
       "w_fall": 13,
       "w_tech": 2,
@@ -261,7 +275,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 13,
-      "player_page": "players/matthew-quinn-8c7564.html"
+      "player_page": "players/matthew-quinn-8c7564.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "James Moriarty",
@@ -271,8 +287,8 @@
       "losses": 17,
       "weight": "132 / 138 / 144",
       "weights": "132 / 138 / 144",
-      "grade": null,
-      "team_points": -14,
+      "grade": "Sr.",
+      "team_points": -8,
       "advancement": null,
       "w_fall": 8,
       "w_tech": 0,
@@ -293,7 +309,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 8,
-      "player_page": "players/james-moriarty-0092f2.html"
+      "player_page": "players/james-moriarty-0092f2.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Alexander Kokolis",
@@ -303,8 +321,8 @@
       "losses": 18,
       "weight": "190 / 215",
       "weights": "190 / 215",
-      "grade": null,
-      "team_points": -19,
+      "grade": "Sr.",
+      "team_points": -10,
       "advancement": null,
       "w_fall": 9,
       "w_tech": 0,
@@ -325,7 +343,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 9,
-      "player_page": "players/alexander-kokolis-82ea95.html"
+      "player_page": "players/alexander-kokolis-82ea95.html",
+      "points_basis": "sheet_breakdown",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Mark Finelli",
@@ -335,8 +355,8 @@
       "losses": 5,
       "weight": "106 / 113",
       "weights": "106 / 113",
-      "grade": null,
-      "team_points": 45,
+      "grade": "Fr.",
+      "team_points": 42,
       "advancement": null,
       "w_fall": 9,
       "w_tech": 0,
@@ -355,9 +375,11 @@
       "l_tb": 0,
       "l_inj": 0,
       "l_dq": 0,
-      "l_ff": 0,
+      "l_ff": 1,
       "pins": 9,
-      "player_page": "players/mark-finelli-eb99cf.html"
+      "player_page": "players/mark-finelli-eb99cf.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Tyler Aschim",
@@ -367,8 +389,8 @@
       "losses": 20,
       "weight": "190 / 215",
       "weights": "190 / 215",
-      "grade": null,
-      "team_points": -65,
+      "grade": "Jr.",
+      "team_points": -61,
       "advancement": null,
       "w_fall": 5,
       "w_tech": 0,
@@ -389,7 +411,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 5,
-      "player_page": "players/tyler-aschim-152883.html"
+      "player_page": "players/tyler-aschim-152883.html",
+      "points_basis": "sheet_breakdown",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Avery Rubano",
@@ -397,10 +421,10 @@
       "loss": 17,
       "wins": 7,
       "losses": 17,
-      "weight": "157 / 150",
-      "weights": "157 / 150",
-      "grade": null,
-      "team_points": -64,
+      "weight": "150 / 157",
+      "weights": "150 / 157",
+      "grade": "Fr.",
+      "team_points": -61,
       "advancement": null,
       "w_fall": 2,
       "w_tech": 0,
@@ -421,7 +445,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 2,
-      "player_page": "players/avery-rubano-193d00.html"
+      "player_page": "players/avery-rubano-193d00.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Lucas Estevez",
@@ -431,8 +457,8 @@
       "losses": 21,
       "weight": "165 / 175",
       "weights": "165 / 175",
-      "grade": null,
-      "team_points": -78,
+      "grade": "So.",
+      "team_points": -74,
       "advancement": null,
       "w_fall": 4,
       "w_tech": 0,
@@ -453,7 +479,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 4,
-      "player_page": "players/lucas-estevez-5fbc2d.html"
+      "player_page": "players/lucas-estevez-5fbc2d.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Alexander Pollock",
@@ -463,8 +491,8 @@
       "losses": 16,
       "weight": "138 / 144",
       "weights": "138 / 144",
-      "grade": null,
-      "team_points": -66,
+      "grade": "Sr.",
+      "team_points": -60,
       "advancement": null,
       "w_fall": 3,
       "w_tech": 0,
@@ -473,7 +501,7 @@
       "w_sv": 0,
       "w_tb": 0,
       "w_ff": 2,
-      "w_inj": 0,
+      "w_inj": 1,
       "w_dq": 0,
       "l_fall": 16,
       "l_tech": 0,
@@ -485,7 +513,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 3,
-      "player_page": "players/alexander-pollock-a455aa.html"
+      "player_page": "players/alexander-pollock-a455aa.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Asher Harrington",
@@ -495,7 +525,7 @@
       "losses": 0,
       "weight": "120",
       "weights": "120",
-      "grade": null,
+      "grade": "Jr.",
       "team_points": 6,
       "advancement": null,
       "w_fall": 0,
@@ -517,7 +547,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/asher-harrington-11a3c1.html"
+      "player_page": "players/asher-harrington-11a3c1.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Caden Mobley-McHenry",
@@ -527,7 +559,7 @@
       "losses": 0,
       "weight": "285",
       "weights": "285",
-      "grade": null,
+      "grade": "Sr.",
       "team_points": 6,
       "advancement": null,
       "w_fall": 1,
@@ -549,7 +581,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 1,
-      "player_page": "players/caden-mobley-mchenry-eb1435.html"
+      "player_page": "players/caden-mobley-mchenry-eb1435.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Colin Wall",
@@ -559,7 +593,7 @@
       "losses": 0,
       "weight": "285",
       "weights": "285",
-      "grade": null,
+      "grade": "Fr.",
       "team_points": 6,
       "advancement": null,
       "w_fall": 0,
@@ -581,7 +615,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/colin-wall-62679f.html"
+      "player_page": "players/colin-wall-62679f.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Brett Strohm",
@@ -591,7 +627,7 @@
       "losses": 1,
       "weight": "157",
       "weights": "157",
-      "grade": null,
+      "grade": "Jr.",
       "team_points": 0,
       "advancement": null,
       "w_fall": 1,
@@ -613,7 +649,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 1,
-      "player_page": "players/brett-strohm-e51342.html"
+      "player_page": "players/brett-strohm-e51342.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Aloysius FitzPatrick",
@@ -623,7 +661,7 @@
       "losses": 2,
       "weight": "132",
       "weights": "132",
-      "grade": null,
+      "grade": "So.",
       "team_points": -6,
       "advancement": null,
       "w_fall": 1,
@@ -645,7 +683,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 1,
-      "player_page": "players/aloysius-fitzpatrick-8f2de4.html"
+      "player_page": "players/aloysius-fitzpatrick-8f2de4.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Christian Pinto",
@@ -655,7 +695,7 @@
       "losses": 1,
       "weight": "285",
       "weights": "285",
-      "grade": null,
+      "grade": "Fr.",
       "team_points": -6,
       "advancement": null,
       "w_fall": 0,
@@ -677,7 +717,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/christian-pinto-c78672.html"
+      "player_page": "players/christian-pinto-c78672.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Dominic FitzPatrick",
@@ -687,7 +729,7 @@
       "losses": 1,
       "weight": "132",
       "weights": "132",
-      "grade": null,
+      "grade": "Fr.",
       "team_points": -6,
       "advancement": null,
       "w_fall": 0,
@@ -709,7 +751,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/dominic-fitzpatrick-723015.html"
+      "player_page": "players/dominic-fitzpatrick-723015.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Dominic Harris",
@@ -719,7 +763,7 @@
       "losses": 2,
       "weight": "150",
       "weights": "150",
-      "grade": null,
+      "grade": "So.",
       "team_points": -12,
       "advancement": null,
       "w_fall": 0,
@@ -741,7 +785,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/dominic-harris-d7584f.html"
+      "player_page": "players/dominic-harris-d7584f.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Jackson O`Connor",
@@ -751,7 +797,7 @@
       "losses": 3,
       "weight": "132 / 138",
       "weights": "132 / 138",
-      "grade": null,
+      "grade": "Fr.",
       "team_points": -18,
       "advancement": null,
       "w_fall": 0,
@@ -773,7 +819,9 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/jackson-o-connor-4ecad6.html"
+      "player_page": "players/jackson-o-connor-4ecad6.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
     },
     {
       "name": "Travis Hoskins",
@@ -783,7 +831,7 @@
       "losses": 8,
       "weight": "175",
       "weights": "175",
-      "grade": null,
+      "grade": "Jr.",
       "team_points": -48,
       "advancement": null,
       "w_fall": 0,
@@ -805,7 +853,45 @@
       "l_dq": 0,
       "l_ff": 0,
       "pins": 0,
-      "player_page": "players/travis-hoskins-7d5dfd.html"
+      "player_page": "players/travis-hoskins-7d5dfd.html",
+      "points_basis": "tw_varsity_bouts",
+      "record_scope": "varsity_only"
+    },
+    {
+      "name": "Joe Leto",
+      "win": 2,
+      "loss": 1,
+      "wins": 2,
+      "losses": 1,
+      "weight": "215",
+      "weights": "215",
+      "grade": "Fr.",
+      "team_points": 6,
+      "advancement": null,
+      "w_fall": 0,
+      "w_tech": 0,
+      "w_maj": 0,
+      "w_dec": 0,
+      "w_sv": 0,
+      "w_tb": 0,
+      "w_ff": 2,
+      "w_inj": 0,
+      "w_dq": 0,
+      "l_fall": 1,
+      "l_tech": 0,
+      "l_maj": 0,
+      "l_dec": 0,
+      "l_sv": 0,
+      "l_tb": 0,
+      "l_ff": 0,
+      "l_inj": 0,
+      "l_dq": 0,
+      "pins": 0,
+      "player_page": "players/joe-leto-4395f4.html",
+      "record_scope": "varsity_only",
+      "points_basis": "tw_varsity_bouts",
+      "added_from_tw": true
     }
-  ]
+  ],
+  "breakdown_points_convention": "standard_dual_scoring_varsity_net (Fall/FF/DQ/Inj-Def/Med-Forf=6, TF=5, MD=4, Dec/SV/TB=3); wins add, losses subtract; varsity bouts only; byes skipped. Breakdown + points from TW varsity bouts when TW varsity W-L equals the sheet record; otherwise sheet record and breakdown kept and points computed NET from the sheet breakdown."
 }

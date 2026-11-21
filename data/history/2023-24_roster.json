@@ -1,0 +1,333 @@
+{
+  "schema_version": 1,
+  "season": "2023-24",
+  "title": "2023-2024 Season",
+  "updated_at": "2026-11-21T09:13:36-05:00",
+  "weight_classes": [
+    "106",
+    "113",
+    "120",
+    "126",
+    "132",
+    "138",
+    "144",
+    "150",
+    "157",
+    "165",
+    "175",
+    "190",
+    "215",
+    "285"
+  ],
+  "derivation": "dual_bouts",
+  "derivation_note": "Most varsity dual appearances per NJSIAA weight.",
+  "counts": {
+    "filled": 14,
+    "vacant": 0,
+    "weight_classes": 14,
+    "full_roster": 47
+  },
+  "slots": [
+    {
+      "assigned_weight": "106",
+      "vacant": false,
+      "wrestler_id": "24669217132",
+      "name": "Joseph Hart",
+      "grade": "Jr.",
+      "wins": 14,
+      "losses": 14,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2023/12/boys-wrestling-group-and-ind-shots-6-of-22-300x300.jpg",
+      "player_page": "players/joseph-hart-8e69d7.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 34,
+      "career_losses": 25,
+      "seasons_on_record": 3,
+      "weights_wrestled": [
+        "106",
+        "113"
+      ]
+    },
+    {
+      "assigned_weight": "113",
+      "vacant": false,
+      "wrestler_id": "24669242132",
+      "name": "Jordan Segal",
+      "grade": "So.",
+      "wins": 39,
+      "losses": 8,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-112-of-17-XL-300x300.jpg",
+      "player_page": "players/jordan-segal-201132.html",
+      "prestige_points": 105,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 107,
+      "career_losses": 25,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "106",
+        "107",
+        "113",
+        "120"
+      ]
+    },
+    {
+      "assigned_weight": "120",
+      "vacant": false,
+      "wrestler_id": "24669238132",
+      "name": "Garrett Borlaug",
+      "grade": "So.",
+      "wins": 12,
+      "losses": 20,
+      "photo": "assets/img/roster/garrett-borlaug.jpg",
+      "player_page": "players/garrett-borlaug-199132.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 30,
+      "career_losses": 47,
+      "seasons_on_record": 3,
+      "weights_wrestled": [
+        "113",
+        "120"
+      ]
+    },
+    {
+      "assigned_weight": "126",
+      "vacant": false,
+      "wrestler_id": "24669225132",
+      "name": "Luke Sherlock",
+      "grade": "Jr.",
+      "wins": 36,
+      "losses": 7,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-116-of-17-XL-300x300.jpg",
+      "player_page": "players/luke-sherlock-7859c5.html",
+      "prestige_points": 90,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 115,
+      "career_losses": 23,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "120",
+        "121",
+        "126",
+        "132",
+        "138"
+      ]
+    },
+    {
+      "assigned_weight": "132",
+      "vacant": false,
+      "wrestler_id": "24669244132",
+      "name": "Mark Finelli",
+      "grade": "So.",
+      "wins": 14,
+      "losses": 15,
+      "photo": null,
+      "player_page": "players/mark-finelli-eb99cf.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 25,
+      "career_losses": 20,
+      "seasons_on_record": 2,
+      "weights_wrestled": [
+        "126",
+        "132"
+      ]
+    },
+    {
+      "assigned_weight": "138",
+      "vacant": false,
+      "wrestler_id": "25400054132",
+      "name": "Trevor Sieben",
+      "grade": "Fr.",
+      "wins": 11,
+      "losses": 20,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2023/12/boys-wrestling-group-and-ind-shots-9-of-22-300x300.jpg",
+      "player_page": "players/trevor-sieben-108132.html",
+      "prestige_points": 15,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 43,
+      "career_losses": 48,
+      "seasons_on_record": 3,
+      "weights_wrestled": [
+        "138"
+      ]
+    },
+    {
+      "assigned_weight": "144",
+      "vacant": false,
+      "wrestler_id": "25400221132",
+      "name": "Max Spitznas",
+      "grade": "Fr.",
+      "wins": 10,
+      "losses": 21,
+      "photo": "assets/img/roster/max-spitznas.jpg",
+      "player_page": "players/max-spitznas-109132.html",
+      "prestige_points": 15,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 53,
+      "career_losses": 44,
+      "seasons_on_record": 3,
+      "weights_wrestled": [
+        "144"
+      ]
+    },
+    {
+      "assigned_weight": "150",
+      "vacant": false,
+      "wrestler_id": "24669221132",
+      "name": "Brett Strohm",
+      "grade": "Sr.",
+      "wins": 15,
+      "losses": 6,
+      "photo": null,
+      "player_page": "players/brett-strohm-e51342.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 16,
+      "career_losses": 7,
+      "seasons_on_record": 2,
+      "weights_wrestled": [
+        "150",
+        "157",
+        "165"
+      ]
+    },
+    {
+      "assigned_weight": "157",
+      "vacant": false,
+      "wrestler_id": "24669226132",
+      "name": "Lucas Estevez",
+      "grade": "Jr.",
+      "wins": 17,
+      "losses": 13,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2023/12/boys-wrestling-group-and-ind-shots-13-of-22-300x300.jpg",
+      "player_page": "players/lucas-estevez-5fbc2d.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 44,
+      "career_losses": 48,
+      "seasons_on_record": 3,
+      "weights_wrestled": [
+        "157",
+        "165",
+        "175"
+      ]
+    },
+    {
+      "assigned_weight": "165",
+      "vacant": false,
+      "wrestler_id": "24669218132",
+      "name": "Chris Ahrens",
+      "grade": "Jr.",
+      "wins": 31,
+      "losses": 9,
+      "photo": "https://shawneewrestling.com/wp-content/uploads/2025/01/wrestling-finals-100-of-17-XL-300x300.jpg",
+      "player_page": "players/chris-ahrens-fa070a.html",
+      "prestige_points": 80,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 115,
+      "career_losses": 36,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "150",
+        "157",
+        "165",
+        "175"
+      ]
+    },
+    {
+      "assigned_weight": "175",
+      "vacant": false,
+      "wrestler_id": "24669214132",
+      "name": "Richard John (RJ) Hunnewell",
+      "grade": "Sr.",
+      "wins": 25,
+      "losses": 14,
+      "photo": null,
+      "player_page": "players/rj-hunnewell-b6f027.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": false,
+      "career_wins": 2,
+      "career_losses": 6,
+      "seasons_on_record": 1,
+      "weights_wrestled": [
+        "175",
+        "190"
+      ]
+    },
+    {
+      "assigned_weight": "190",
+      "vacant": false,
+      "wrestler_id": "25399699132",
+      "name": "Robert Lane",
+      "grade": "Fr.",
+      "wins": 14,
+      "losses": 15,
+      "photo": null,
+      "player_page": "players/robert-lane-106132.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 17,
+      "career_losses": 16,
+      "seasons_on_record": 2,
+      "weights_wrestled": [
+        "190",
+        "215"
+      ]
+    },
+    {
+      "assigned_weight": "215",
+      "vacant": false,
+      "wrestler_id": "24669216132",
+      "name": "Tyler Aschim",
+      "grade": "Sr.",
+      "wins": 6,
+      "losses": 14,
+      "photo": null,
+      "player_page": "players/tyler-aschim-152883.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": true,
+      "career_wins": 15,
+      "career_losses": 38,
+      "seasons_on_record": 4,
+      "weights_wrestled": [
+        "190",
+        "215"
+      ]
+    },
+    {
+      "assigned_weight": "285",
+      "vacant": false,
+      "wrestler_id": "24669239132",
+      "name": "Joe Leto",
+      "grade": "So.",
+      "wins": 4,
+      "losses": 16,
+      "photo": null,
+      "player_page": "players/joe-leto-4395f4.html",
+      "prestige_points": 0,
+      "source": "dual_bouts",
+      "show_career": false,
+      "career_wins": 4,
+      "career_losses": 16,
+      "seasons_on_record": 1,
+      "weights_wrestled": [
+        "215",
+        "285"
+      ]
+    }
+  ]
+}
