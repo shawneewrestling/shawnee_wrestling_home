@@ -122,8 +122,11 @@ def merge_captures(
         for row in schedule:
             rid = str(row.get("event_id") or "")
             pid = str(row.get("parent_event_id") or "")
-            if rid not in (eid, dual_id, parent_id) and pid not in (eid, dual_id, parent_id):
+            ids = {str(x) for x in (eid, dual_id, parent_id) if x}
+            if rid not in ids and pid not in ids:
                 continue
+            if row.get("event_kind") in ("I", "T") or row.get("display_as_event"):
+                continue  # never stamp a dual onto a tournament row
             row["expandable"] = True
             row["tournament_key"] = eid
             # Prefer schedule opponent; else first dual_scores / opponents entry
