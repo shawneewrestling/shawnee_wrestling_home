@@ -12,7 +12,7 @@
   const SEASONS_INDEX_URL = 'data/seasons/index.json';
   const PLACEHOLDER_PHOTO = 'assets/img/wrestler-silhouette.svg';
 
-  const DATA_VERSION = 'r2627g';
+  const DATA_VERSION = 'r2627h';
   function dataUrl(u) {
     // Cache-bust data JSON so browsers/CDN never serve a prior season's roster
     if (!u || !/\.json(\?|$)/i.test(u)) return u;
@@ -104,6 +104,26 @@
     ).join('');
   }
 
+  let footerUpdatedText = '';
+  function applyFooterUpdated() {
+    if (!footerUpdatedText) return;
+    document.querySelectorAll('.site-footer').forEach((el) => {
+      let span = el.querySelector('.footer-updated');
+      if (!span) {
+        span = document.createElement('span');
+        span.className = 'footer-updated';
+        el.appendChild(span);
+      }
+      span.textContent = footerUpdatedText;
+    });
+  }
+  function setFooterUpdated(raw) {
+    if (!raw) return;
+    const d = new Date(raw);
+    footerUpdatedText = isNaN(d) ? `Updated ${raw}` : `Updated ${d.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'America/New_York' })}`;
+    applyFooterUpdated();
+  }
+
   function updateSeasonChrome(seasonId, label) {
     document.querySelectorAll('.site-header .tag').forEach((el) => {
       el.textContent = `Wrestling · ${label}`;
@@ -112,6 +132,7 @@
       // Keep stealth seeding link (same pattern as history.js)
       el.innerHTML = `Shawnee High School <a class="footer-stealth" href="/seeding-af11147f5304/" rel="nofollow">Wrestling</a> · ${esc(label)}`;
     });
+    applyFooterUpdated();
     const sub = document.querySelector('main .page-sub');
     if (!sub) return;
     const page = document.body && document.querySelector('.nav a.active')?.textContent?.trim();
@@ -512,8 +533,8 @@
       <span><strong>Dual record</strong> ${esc(dualRec)}</span>
       <span><strong>Conference</strong> ${esc(confRec)}</span>
       <span><strong>Roster</strong> ${(data.roster || []).length}</span>
-      <span><strong>Events</strong> ${(data.schedule || []).length}</span>
-      <span><strong>Updated</strong> ${esc(m.generated_at)}</span>`);
+      <span><strong>Events</strong> ${(data.schedule || []).length}</span>`);
+    setFooterUpdated(m.generated_at);
     setHtml(document.getElementById('homeCards'), `
       <div class="stat-card"><div class="label">Dual record</div><div class="value">${esc(dualRec)}</div></div>
       <div class="stat-card"><div class="label">Conference</div><div class="value">${esc(confRec)}</div></div>
