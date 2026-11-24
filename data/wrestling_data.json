@@ -889,6 +889,27 @@
       "filter_opponent": "Beast of the East 2026"
     },
     {
+      "event_id": "13564596132",
+      "date": "December 19, 2026",
+      "date_iso": "2026-12-19",
+      "time": "TBD",
+      "time_raw": null,
+      "opponent": null,
+      "event_name": "2025 TCNJ Pride",
+      "location": "Shawnee",
+      "home_away": "event",
+      "level": "Varsity",
+      "event_kind": "Y",
+      "result": null,
+      "score_shawnee": null,
+      "score_opp": null,
+      "score_display": null,
+      "opponent_slug": null,
+      "status": "scheduled",
+      "completed": false,
+      "filter_opponent": "2025 TCNJ Pride"
+    },
+    {
       "event_id": "10979578132",
       "date": "December 21, 2026",
       "date_iso": "2026-12-21",
@@ -929,6 +950,27 @@
       "status": "scheduled",
       "completed": false,
       "filter_opponent": "Point Pleasant Boro"
+    },
+    {
+      "event_id": "13555898132",
+      "date": "December 29, 2026",
+      "date_iso": "2026-12-29",
+      "time": "TBD",
+      "time_raw": null,
+      "opponent": null,
+      "event_name": "2026 Hunterdon Central Invitational",
+      "location": "Shawnee",
+      "home_away": "event",
+      "level": "Varsity",
+      "event_kind": "Y",
+      "result": null,
+      "score_shawnee": null,
+      "score_opp": null,
+      "score_display": null,
+      "opponent_slug": null,
+      "status": "scheduled",
+      "completed": false,
+      "filter_opponent": "2026 Hunterdon Central Invitational"
     },
     {
       "event_id": "10979588132",
@@ -1731,7 +1773,7 @@
   ],
   "standings": {
     "season": "2026-2027",
-    "note": "Preseason \u2014 standings not yet available.",
+    "note": "Preseason — standings not yet available.",
     "teams": []
   },
   "tournament_results": {},
