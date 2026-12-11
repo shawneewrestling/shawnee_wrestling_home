@@ -12,7 +12,7 @@
   const SEASONS_INDEX_URL = 'data/seasons/index.json';
   const PLACEHOLDER_PHOTO = 'assets/img/wrestler-silhouette.svg';
 
-  const DATA_VERSION = 'r2627m';
+  const DATA_VERSION = 'r2627n';
   function dataUrl(u) {
     // Cache-bust data JSON so browsers/CDN never serve a prior season's roster
     if (!u || !/\.json(\?|$)/i.test(u)) return u;
@@ -437,6 +437,25 @@
     return keys.size;
   }
 
+  // Stable schedule anchor for an event. Split tri/quad duals share their
+  // parent event id, so every dual of the event points at the same anchor.
+  function eventAnchorKey(ev, idx) {
+    if (!ev) return '';
+    const id = String(ev.parent_event_id || ev.tournament_key || ev.event_id || '').trim();
+    if (id) return id.replace(/[^A-Za-z0-9_-]+/g, '-');
+    const day = String(ev.date_iso || ev.date || '').trim().toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const name = String(ev.event_name || ev.opponent || ev.filter_opponent || '').trim().toLowerCase()
+      .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+    const base = [day, name].filter(Boolean).join('-');
+    return base || (idx != null ? `row-${idx}` : '');
+  }
+
+  function scheduleHrefForEvent(ev, idx) {
+    const key = eventAnchorKey(ev, idx);
+    return key ? `schedule.html#event-${key}` : 'schedule.html';
+  }
+
   function upcomingEventsFromSchedule(data, now) {
     const stamp = now || new Date();
     const rows = data.schedule || [];
@@ -464,6 +483,7 @@
         time: ev.time || '—',
         dateLabel: ev.date || String(ev.date_iso || '').slice(0, 10),
         dateIso: String(ev.date_iso || '').slice(0, 10),
+        href: scheduleHrefForEvent(ev),
       });
     }
     upcoming.sort((a, b) => a.start - b.start || a.title.localeCompare(b.title));
@@ -517,15 +537,24 @@
       }
       section.hidden = false;
       const next = list[0];
-      setHtml(countdownEl, `<div class="countdown-label">${esc(next.title)}</div>
+      setHtml(countdownEl, `<div class="countdown-label"><a class="home-event-link" href="${esc(next.href)}">${esc(next.title)}</a></div>
         <div class="countdown-value" data-next-start="${esc(next.start.toISOString())}">${esc(formatCountdown(next.start - now))}</div>`);
       setHtml(body, list.map((e) => `
-        <tr>
-          <td>${esc(e.dateLabel)}</td>
-          <td>${esc(e.title)}</td>
-          <td>${esc(e.location)}</td>
-          <td>${esc(e.time)}</td>
+        <tr class="home-event-row" data-href="${esc(e.href)}">
+          <td><a class="home-event-link" href="${esc(e.href)}">${esc(e.dateLabel)}</a></td>
+          <td><a class="home-event-link" href="${esc(e.href)}">${esc(e.title)}</a></td>
+          <td><a class="home-event-link" href="${esc(e.href)}">${esc(e.location)}</a></td>
+          <td><a class="home-event-link" href="${esc(e.href)}">${esc(e.time)}</a></td>
         </tr>`).join(''));
+      body.querySelectorAll('tr.home-event-row').forEach((row) => {
+        row.addEventListener('click', (ev) => {
+          if (ev.target.closest('a')) return;
+          const href = row.getAttribute('data-href');
+          if (!href) return;
+          if (ev.metaKey || ev.ctrlKey) window.open(href, '_blank');
+          else window.location.href = href;
+        });
+      });
     }
 
     paint();
@@ -564,13 +593,10 @@
       const match = scheduleMatchForDual(d, data);
       const panelHtml = match ? tournamentPanel(match, data, 4) : '';
       const canExpand = !!panelHtml;
-      const anchor = dualAnchorId(match || d);
-      const href = canExpand && anchor ? `schedule.html#${anchor}` : '';
-      const trClass = canExpand ? 'home-dual-row is-clickable' : 'home-dual-row';
-      const title = canExpand ? ' title="View bout-by-bout details"' : '';
-      const dataAttrs = canExpand
-        ? ` data-can-expand="1"${anchor ? ` data-dual-id="${esc(anchor)}"` : ''}${href ? ` data-schedule-href="${esc(href)}"` : ''}`
-        : '';
+      const href = scheduleHrefForEvent(match || d);
+      const trClass = 'home-dual-row is-clickable is-schedule-link';
+      const title = ' title="View on schedule"';
+      const dataAttrs = `${canExpand ? ' data-can-expand="1"' : ''} data-schedule-href="${esc(href)}"`;
       if (d.result === 'W') hw += 1;
       else if (d.result === 'L') hl += 1;
       else if (d.result === 'T') ht += 1;
@@ -580,29 +606,20 @@
       const cls = d.result === 'W' ? 'w' : (d.result === 'T' ? 'ev' : 'l');
       const scoreText = dualScoreText(d) || ((d.shawnee != null && d.opp != null) ? `${d.shawnee}-${d.opp}` : '');
       parts.push(`<tr class="${trClass}"${title}${dataAttrs}>
-        <td><div class="opp">${logoImg(d.opponent_logo_local, d.opponent_logo, d.opponent)}<span>${esc(d.opponent)}</span></div></td>
+        <td><div class="opp">${logoImg(d.opponent_logo_local, d.opponent_logo, d.opponent)}<a class="home-event-link" href="${esc(href)}">${esc(d.opponent)}</a></div></td>
         <td class="result-letter"><span class="badge ${cls}">${esc(d.result || '')}</span></td>
         <td class="score-cell">${esc(scoreText)}</td>
         <td class="record-cell">${recordText ? `(${esc(recordText)})` : ''}</td>
       </tr>`);
-      if (panelHtml) {
-        parts.push(panelHtml.replace('class="expand-row"', 'class="expand-row home-dual-expand hidden"'));
-      }
     });
     setHtml(tb, parts.join(''));
-    tb.querySelectorAll('tr.home-dual-row.is-clickable').forEach((row) => {
-      row.setAttribute('aria-expanded', 'false');
+    tb.querySelectorAll('tr.home-dual-row.is-schedule-link').forEach((row) => {
       row.addEventListener('click', (ev) => {
-        if (ev.metaKey || ev.ctrlKey || ev.shiftKey || ev.altKey) {
-          const href = row.getAttribute('data-schedule-href');
-          if (href) window.location.href = href;
-          return;
-        }
-        const panel = row.nextElementSibling;
-        if (!panel || !panel.classList.contains('expand-row')) return;
-        const open = panel.classList.toggle('hidden') === false;
-        row.classList.toggle('is-open', open);
-        row.setAttribute('aria-expanded', open ? 'true' : 'false');
+        if (ev.target.closest('a')) return;
+        const href = row.getAttribute('data-schedule-href');
+        if (!href) return;
+        if (ev.metaKey || ev.ctrlKey) window.open(href, '_blank');
+        else window.location.href = href;
       });
     });
   }
@@ -974,6 +991,8 @@
 
     let w = 0, l = 0, t = 0;
     const parts = [];
+    const eventAnchorsSeen = new Set();
+    const usedRowIds = new Set();
     rows.forEach((m, idx) => {
       if (!m) return;
       const panelHtml = tournamentPanel(m, data);
@@ -994,10 +1013,23 @@
       const scoreCell = completedDual ? esc(dualScoreText(m)) : '';
       const recordCell = running ? `(${esc(running)})` : '';
       const detailsCell = expand || '';
-      const anchor = dualAnchorId(m);
+      let anchor = dualAnchorId(m);
+      if (anchor && usedRowIds.has(anchor)) {
+        let n = 2;
+        while (usedRowIds.has(`${anchor}-${n}`)) n += 1;
+        anchor = `${anchor}-${n}`;
+      }
+      if (anchor) usedRowIds.add(anchor);
       const idAttr = anchor ? ` id="${esc(anchor)}"` : '';
-      parts.push(`<tr class="sched-row" data-eid="${esc(m.event_id || '')}"${idAttr}>
-        <td>${esc(m.date_iso || m.date || '')}</td>
+      const evKey = eventAnchorKey(m, idx);
+      const evAnchor = evKey ? `event-${evKey}` : '';
+      const firstOfEvent = !!evAnchor && !eventAnchorsSeen.has(evAnchor);
+      if (evAnchor) eventAnchorsSeen.add(evAnchor);
+      const evAttr = evAnchor ? ` data-event-anchor="${esc(evAnchor)}"` : '';
+      const evSpan = firstOfEvent && evAnchor !== anchor
+        ? `<span class="event-anchor" id="${esc(evAnchor)}" aria-hidden="true"></span>` : '';
+      parts.push(`<tr class="sched-row" data-eid="${esc(m.event_id || '')}"${evAttr}${idAttr}>
+        <td>${evSpan}${esc(m.date_iso || m.date || '')}</td>
         <td>${oppCell(m)}</td>
         <td>${esc(siteCell(m))}</td>
         <td>${esc(timeLabel)}</td>
@@ -1021,25 +1053,63 @@
         btn.textContent = open ? 'Hide' : 'Details';
       });
     });
-    const hash = (location.hash || '').replace(/^#/, '');
-    if (hash) {
-      let target = null;
-      try {
-        target = body.querySelector('tr.sched-row#' + CSS.escape(hash));
-      } catch (e) {
-        target = body.querySelector('tr.sched-row[id="' + hash.replace(/"/g, '') + '"]');
+    scrollToScheduleHash();
+    if (!scheduleHashListenerBound) {
+      scheduleHashListenerBound = true;
+      window.addEventListener('hashchange', () => scrollToScheduleHash());
+    }
+  }
+
+  var scheduleHashListenerBound = false;
+  var scheduleHighlightTimer = null;
+
+  function scrollToScheduleHash() {
+    const body = document.querySelector('#scheduleTable tbody');
+    if (!body) return;
+    let hash = (location.hash || '').replace(/^#/, '');
+    if (!hash || hash.startsWith('season=')) return;
+    try { hash = decodeURIComponent(hash); } catch (_) {}
+    let target = null;
+    try {
+      target = document.getElementById(hash);
+    } catch (_) {}
+    if (!target) {
+      target = body.querySelector('tr.sched-row[id="' + hash.replace(/"/g, '') + '"]');
+    }
+    if (target && !body.contains(target)) target = null;
+    let rows = [];
+    if (target) {
+      const row = target.closest('tr');
+      if (target.classList.contains('event-anchor') && row) {
+        const key = row.getAttribute('data-event-anchor');
+        rows = key ? [...body.querySelectorAll('tr.sched-row')].filter((r) => r.getAttribute('data-event-anchor') === key) : [row];
+      } else if (row) {
+        rows = [row];
       }
-      if (target) {
-        const btn = target.querySelector('.expand-btn');
-        const panel = target.nextElementSibling;
-        if (btn && panel && panel.classList.contains('expand-row')) {
-          panel.classList.remove('hidden');
-          btn.setAttribute('aria-expanded', 'true');
-          btn.textContent = 'Hide';
-          target.scrollIntoView({ block: 'center' });
-        }
+    } else if (hash.startsWith('event-')) {
+      rows = [...body.querySelectorAll('tr.sched-row')].filter((r) => r.getAttribute('data-event-anchor') === hash);
+    }
+    if (!rows.length) return;
+    const first = rows[0];
+    // Legacy dual-... links open the bout details panel.
+    if (!hash.startsWith('event-')) {
+      const btn = first.querySelector('.expand-btn');
+      const panel = first.nextElementSibling;
+      if (btn && panel && panel.classList.contains('expand-row')) {
+        panel.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        btn.textContent = 'Hide';
       }
     }
+    first.scrollIntoView({ block: 'center', behavior: 'smooth' });
+    body.querySelectorAll('tr.sched-row.is-hash-target').forEach((r) => r.classList.remove('is-hash-target'));
+    if (scheduleHighlightTimer) clearTimeout(scheduleHighlightTimer);
+    // Force reflow so re-highlighting the same row restarts the animation.
+    void first.offsetWidth;
+    rows.forEach((r) => r.classList.add('is-hash-target'));
+    scheduleHighlightTimer = setTimeout(() => {
+      rows.forEach((r) => r.classList.remove('is-hash-target'));
+    }, 3200);
   }
 
   function isShawneeVenue(loc) {
