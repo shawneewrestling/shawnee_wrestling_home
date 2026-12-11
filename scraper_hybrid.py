@@ -223,6 +223,13 @@ def parse_schedule_rows(rows: List[Any]) -> List[Dict[str, Any]]:
             schedule.append(match)
         except Exception as e:
             logger.warning("schedule row parse error: %s", e)
+    # Event rows carry no venue in the TW feed ([16] is "Shawnee"); apply
+    # confirmed venues from data/venue_overrides.json.
+    try:
+        from venue_overrides import apply_venue_overrides
+        apply_venue_overrides(schedule)
+    except Exception:
+        pass
     return schedule
 
 

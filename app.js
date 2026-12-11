@@ -12,7 +12,7 @@
   const SEASONS_INDEX_URL = 'data/seasons/index.json';
   const PLACEHOLDER_PHOTO = 'assets/img/wrestler-silhouette.svg';
 
-  const DATA_VERSION = 'r2627n';
+  const DATA_VERSION = 'r2627o';
   function dataUrl(u) {
     // Cache-bust data JSON so browsers/CDN never serve a prior season's roster
     if (!u || !/\.json(\?|$)/i.test(u)) return u;

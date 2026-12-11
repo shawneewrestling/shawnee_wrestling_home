@@ -172,6 +172,13 @@ def parse_schedule_rows(rows: List[Any]) -> List[Dict[str, Any]]:
             })
         except Exception:
             continue
+    # Event rows (tri/quad/tournament) carry no venue in this feed: [16] is the
+    # team whose schedule is viewed ("Shawnee"). Apply confirmed venues.
+    try:
+        from venue_overrides import apply_venue_overrides
+        apply_venue_overrides(schedule)
+    except Exception:
+        pass
     return schedule
 
 

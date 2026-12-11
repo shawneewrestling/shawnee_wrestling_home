@@ -229,6 +229,11 @@ def enrich_schedule(data: Dict[str, Any], capture_dir: Path | None = None) -> Di
 
     data["schedule"] = new_schedule
     data.setdefault("enrichment", {})["splits"] = split_log
+    try:
+        from venue_overrides import apply_venue_overrides
+        apply_venue_overrides(new_schedule)
+    except Exception as e:  # never break enrichment on a missing override file
+        logger.warning("venue overrides not applied: %s", e)
 
     # Canonical dual record from ALL dual listings (incl. multi-meet splits).
     # results_ledger owns dual_scores / metadata records / standings rows.

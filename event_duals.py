@@ -163,6 +163,8 @@ def main() -> int:
     for path in (sched_path, data_path):
         doc = json.loads(path.read_text())
         doc["schedule"] = apply_to_schedule(doc["schedule"], plans, logos_map)
+        from venue_overrides import apply_venue_overrides
+        apply_venue_overrides(doc["schedule"], a.season)
         print(path.name, "rows", len(doc["schedule"]))
         if a.write:
             path.write_text(json.dumps(doc, indent=2, ensure_ascii=False))
