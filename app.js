@@ -12,7 +12,7 @@
   const SEASONS_INDEX_URL = 'data/seasons/index.json';
   const PLACEHOLDER_PHOTO = 'assets/img/wrestler-silhouette.svg';
 
-  const DATA_VERSION = 'r2627l';
+  const DATA_VERSION = 'r2627m';
   function dataUrl(u) {
     // Cache-bust data JSON so browsers/CDN never serve a prior season's roster
     if (!u || !/\.json(\?|$)/i.test(u)) return u;
@@ -426,6 +426,17 @@
     });
   }
 
+  // A tri/quad is one event even though each dual gets its own schedule row.
+  function uniqueEventCount(rows) {
+    const keys = new Set();
+    (rows || []).forEach((ev, i) => {
+      if (!ev) return;
+      const id = String(ev.parent_event_id || ev.event_id || '').trim();
+      keys.add(id || `row-${i}`);
+    });
+    return keys.size;
+  }
+
   function upcomingEventsFromSchedule(data, now) {
     const stamp = now || new Date();
     const rows = data.schedule || [];
@@ -533,7 +544,7 @@
       <span><strong>Dual record</strong> ${esc(dualRec)}</span>
       <span><strong>Conference</strong> ${esc(confRec)}</span>
       <span><strong>Roster</strong> ${(data.roster || []).length}</span>
-      <span><strong>Events</strong> ${(data.schedule || []).length}</span>`);
+      <span><strong>Events</strong> ${uniqueEventCount(data.schedule)}</span>`);
     setFooterUpdated(m.generated_at);
     setHtml(document.getElementById('homeCards'), `
       <div class="stat-card"><div class="label">Dual record</div><div class="value">${esc(dualRec)}</div></div>

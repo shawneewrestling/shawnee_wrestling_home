@@ -123,6 +123,56 @@ class TwClient:
             raise TwClientError(f"getTeamSchedule expected list, got {type(data)}")
         return data
 
+    def get_event_teams(self, event_id: str) -> List[Dict[str, str]]:
+        """Teams entered in an event (the 'Teams' view after the schedule row).
+
+        Server-side: LoadBalance -> MainFrame.jsp (POST form with eventId) ->
+        EventMatches.jsp frame, whose page script embeds the event's team list
+        (``stTeams``). Returns [] when TW lists no teams or the page is empty.
+        """
+        event_id = str(event_id or "").strip()
+        if not event_id:
+            return []
+        r = self.session.get(
+            f"{LOAD_BALANCE}?seasonId={self.season_id}&gbId={self.gb_id}"
+            "&pageName=EventMatches.jsp",
+            timeout=self.timeout,
+        )
+        m = re.search(r'action = "\./(MainFrame\.jsp[^"]+)"', r.text)
+        if r.status_code != 200 or not m:
+            raise TwClientError("LoadBalance shell for EventMatches had no MainFrame action")
+        form = {
+            "seasonId": self.season_id, "gbId": self.gb_id, "uname": "",
+            "myTrackId": "", "pageName": "EventMatches.jsp", "hideFrame": "",
+            "wrestlerId": "", "dualId": "", "teamId": "", "eventId": event_id,
+        }
+        r2 = self.session.post(f"{TW_ORIGIN}/tw/seasons/{m.group(1)}", data=form, timeout=self.timeout)
+        f = re.search(r"(EventMatches\.jsp[^'\"]*twSessionId=\w+)", r2.text)
+        if not f:
+            return []
+        r3 = self.session.get(f"{TW_ORIGIN}/tw/seasons/{f.group(1)}", timeout=self.timeout)
+        x = r3.text
+        i = x.find("stTeams = eval")
+        if i < 0:
+            return []
+        j = x.rfind('jsonStr = "', 0, i)
+        k = x.find('";', j)
+        raw = x[j + len('jsonStr = "'):k].replace('\\"', '"')
+        rows = json.loads(raw) if raw else []
+        return [
+            {"tw_team_id": str(t[3]), "name": str(t[1]).strip(), "state": t[2], "abbr": t[10]}
+            for t in rows if isinstance(t, list) and len(t) > 10
+        ]
+
+    def get_event_duals(self, event_id: str, team_id: Optional[str] = None) -> List[Any]:
+        """Dual rows TW has scheduled inside a parent event (same row layout as
+        getTeamSchedule; scores in [18]/[21] once entered)."""
+        event_id = str(event_id or "").strip()
+        if not event_id:
+            return []
+        data = self.ajax("getTeamSchedule", teamId=team_id or self.team_id, parentEventId=event_id)
+        return data if isinstance(data, list) else []
+
     def get_wrestlers(self) -> List[Any]:
         data = self.ajax("getWrestlers")
         if data is None:
