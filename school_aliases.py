@@ -62,10 +62,12 @@ SCHOOLS: Dict[str, Dict[str, Any]] = {
     "st-joseph-hammonton": {"name": "St. Joseph (Hammonton)", "aliases": [
         "st joseph (hammonton) hs", "st. joes (hamm)", "st joes (hamm)", "st. joseph hammonton",
         "st joseph hammonton", "st. joe's hammonton", "sjhh", "st joes hammonton",
+        "st. joseph (hamm.)", "st joseph (hamm.)", "st. joseph (hamm)",
     ]},
     "pennsauken": {"name": "Pennsauken", "aliases": ["pennsauken", "pc", "pennsauken hs"]},
     "timber-creek": {"name": "Timber Creek", "aliases": ["timber creek", "timber creek hs"]},
     "kingsway": {"name": "Kingsway Regional", "aliases": ["kingsway", "kingsway regional"]},
+    "gateway": {"name": "Gateway", "aliases": ["gateway", "gateway/woodbury", "gateway regional"]},
     "ocean-city": {"name": "Ocean City", "aliases": ["ocean city"]},
     "woodstown": {"name": "Woodstown", "aliases": ["woodstown"]},
     "overbrook": {"name": "Overbrook", "aliases": ["overbrook"]},
@@ -78,12 +80,13 @@ SCHOOLS: Dict[str, Dict[str, Any]] = {
     "st-peters-prep": {"name": "St. Peter's Prep", "aliases": ["st peters preparatory school", "st. peters preparatory school", "st peter's prep"]},
     "peddie": {"name": "Peddie School", "aliases": ["the peddie school", "peddie"]},
     "hunterdon-central": {"name": "Hunterdon Central", "aliases": ["hunterdon central reg", "hunterdon central"]},
-    "southern-regional": {"name": "Southern Regional", "aliases": ["southern regional"]},
+    "southern-regional": {"name": "Southern Regional", "aliases": ["southern regional", "southern"]},
     "toms-river-east": {"name": "Toms River East", "aliases": ["toms river east h.s.", "toms river east"]},
     "immaculata": {"name": "Immaculata", "aliases": ["immaculata"]},
     "nutley": {"name": "Nutley", "aliases": ["nutley"]},
     "livingston": {"name": "Livingston", "aliases": ["livingston"]},
     "morris-hills": {"name": "Morris Hills", "aliases": ["morris hills"]},
+    "holy-cross-prep": {"name": "Holy Cross Prep", "aliases": ["holy cross prep", "holy cross"]},
 }
 
 

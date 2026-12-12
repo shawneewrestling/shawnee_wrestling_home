@@ -89,9 +89,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "camden",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/camden-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2761.png",
+      "opponent_logo_local": "assets/logos/camden.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -149,9 +149,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "williamstown",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4910.png",
+      "opponent_logo_local": "assets/logos/williamstown.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -249,9 +249,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "barnegat",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2622.png",
+      "opponent_logo_local": "assets/logos/barnegat.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -269,9 +269,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "burlington-township",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2742.png",
+      "opponent_logo_local": "assets/logos/burlington-township.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -289,9 +289,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "lower-cape-may",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3731.png",
+      "opponent_logo_local": "assets/logos/lower-cape-may.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -309,9 +309,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "winslow",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/winslow-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
+      "opponent_logo_local": "assets/logos/winslow.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -329,9 +329,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "maple-shade",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3778.png",
+      "opponent_logo_local": "assets/logos/maple-shade.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -369,9 +369,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "gateway",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3209.png",
+      "opponent_logo_local": "assets/logos/gateway.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -469,9 +469,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "clearview-njsiaa-south-jersey-group-4-tournament-first-round",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2861.png",
+      "opponent_logo_local": "assets/logos/clearview.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -509,9 +509,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "sterling",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4594.png",
+      "opponent_logo_local": "assets/logos/sterling.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -529,9 +529,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "holy-cross-prep",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/5161.png",
+      "opponent_logo_local": "assets/logos/holy-cross-prep.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {

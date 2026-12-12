@@ -91,9 +91,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "hammonton",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3305.png",
+      "opponent_logo_local": "assets/logos/hammonton.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -111,9 +111,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "winslow",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/winslow-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
+      "opponent_logo_local": "assets/logos/winslow.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -191,9 +191,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "pinelands",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4303.png",
+      "opponent_logo_local": "assets/logos/pinelands.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -211,9 +211,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "jackson-liberty",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/6306.png",
+      "opponent_logo_local": "assets/logos/jackson-liberty.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -231,9 +231,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "raritan",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4364.png",
+      "opponent_logo_local": "assets/logos/raritan.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -251,9 +251,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "egg-harbor",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3042.png",
+      "opponent_logo_local": "assets/logos/egg-harbor.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -331,9 +331,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "clearview",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2861.png",
+      "opponent_logo_local": "assets/logos/clearview.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -351,9 +351,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "pennsville",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4282.png",
+      "opponent_logo_local": "assets/logos/pennsville.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -371,9 +371,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "st-augustine",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4976.png",
+      "opponent_logo_local": "assets/logos/st-augustine.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -411,9 +411,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "camden",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/camden-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2761.png",
+      "opponent_logo_local": "assets/logos/camden.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -491,9 +491,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "clearview-njsiaa-tournament-semifinal-round-group-4",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2861.png",
+      "opponent_logo_local": "assets/logos/clearview.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -511,9 +511,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "southern-njsiaa-tournament-final-round-group-4",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4572.png",
+      "opponent_logo_local": "assets/logos/southern.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {

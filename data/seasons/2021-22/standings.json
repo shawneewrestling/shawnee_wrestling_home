@@ -210,8 +210,8 @@
           "pf": 454,
           "pa": 1354,
           "team_slug": "winslow",
-          "logo_local": "assets/logos/winslow-initials.png",
-          "logo": null,
+          "logo_local": "assets/logos/winslow.png",
+          "logo": "https://nj.vsand-static.com/Logos/4927.png",
           "is_shawnee": false,
           "rank": 5
         },
@@ -227,8 +227,8 @@
           "pf": 0,
           "pa": 0,
           "team_slug": "camden",
-          "logo_local": "assets/logos/camden-initials.png",
-          "logo": null,
+          "logo_local": "assets/logos/camden.png",
+          "logo": "https://nj.vsand-static.com/Logos/2761.png",
           "is_shawnee": false,
           "rank": 6
         }

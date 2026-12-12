@@ -49,9 +49,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "winslow",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/winslow-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
+      "opponent_logo_local": "assets/logos/winslow.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -69,9 +69,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "hammonton",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3305.png",
+      "opponent_logo_local": "assets/logos/hammonton.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -89,9 +89,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "oakcrest",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4193.png",
+      "opponent_logo_local": "assets/logos/oakcrest.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -109,9 +109,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "st-joseph-hamm",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4992.png",
+      "opponent_logo_local": "assets/logos/st-joseph-hammonton.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -189,9 +189,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "delbarton",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/6255.png",
+      "opponent_logo_local": "assets/logos/delbarton.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -329,9 +329,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "camden",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/camden-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2761.png",
+      "opponent_logo_local": "assets/logos/camden.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -369,9 +369,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "hammonton-njsiaa-tournament-first-round-group-3",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3305.png",
+      "opponent_logo_local": "assets/logos/hammonton.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {

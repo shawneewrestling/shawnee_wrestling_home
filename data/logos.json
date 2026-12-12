@@ -274,56 +274,342 @@
   "st-joseph-hammonton": {
     "name": "St. Joseph (Hammonton)",
     "slug": "stjosephhammonton",
-    "logo_url": null,
-    "local": "assets/logos/st-joseph-hammonton-initials.png",
-    "source": "initials-badge"
+    "logo_url": "https://nj.vsand-static.com/Logos/4992.png",
+    "local": "assets/logos/st-joseph-hammonton.png",
+    "source": "highschoolsports.nj.com",
+    "hss_path": "/school/hammonton-st-joseph-hamm"
   },
   "camden": {
-    "local": "assets/logos/camden-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/camden.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Camden",
+    "logo_url": "https://nj.vsand-static.com/Logos/2761.png",
+    "hss_path": "/school/camden-camden"
   },
   "winslow": {
-    "local": "assets/logos/winslow-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/winslow.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Winslow",
+    "logo_url": "https://nj.vsand-static.com/Logos/4927.png",
+    "hss_path": "/school/atco-winslow"
   },
   "holy-spirit": {
-    "local": "assets/logos/holy-spirit-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/holy-spirit.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Holy Spirit",
+    "logo_url": "https://nj.vsand-static.com/Logos/4973.png",
+    "hss_path": "/school/absecon-holy-spirit"
   },
   "mainland-regional": {
-    "local": "assets/logos/mainland-regional-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/mainland-regional.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Mainland Regional",
+    "logo_url": "https://nj.vsand-static.com/Logos/3758.png",
+    "hss_path": "/school/linwood-mainland"
   },
   "long-branch": {
-    "local": "assets/logos/long-branch-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/long-branch.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Long Branch",
+    "logo_url": "https://nj.vsand-static.com/Logos/3716.png",
+    "hss_path": "/school/long-branch-long-branch"
   },
   "st-peters-prep": {
-    "local": "assets/logos/st-peters-prep-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/st-peters-prep.png",
+    "source": "highschoolsports.nj.com",
+    "name": "St. Peter's Prep",
+    "logo_url": "https://nj.vsand-static.com/Logos/5489.png",
+    "hss_path": "/school/jersey-city-st-peters-prep"
   },
   "bishop-hendricken": {
     "local": "assets/logos/bishop-hendricken-initials.png",
     "source": "initials-badge"
   },
   "bergen-catholic": {
-    "local": "assets/logos/bergen-catholic-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/bergen-catholic.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Bergen Catholic",
+    "logo_url": "https://nj.vsand-static.com/Logos/5083.png",
+    "hss_path": "/school/oradell-bergen-catholic"
   },
   "jackson-liberty": {
-    "local": "assets/logos/jackson-liberty-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/jackson-liberty.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Jackson Liberty",
+    "logo_url": "https://nj.vsand-static.com/Logos/6306.png",
+    "hss_path": "/school/jackson-jackson-liberty"
   },
   "toms-river-east": {
-    "local": "assets/logos/toms-river-east-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/toms-river-east.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Toms River East",
+    "logo_url": "https://nj.vsand-static.com/Logos/4685.png",
+    "hss_path": "/school/toms-river-toms-river-east"
   },
   "hopewell-valley": {
-    "local": "assets/logos/hopewell-valley-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/hopewell-valley.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Hopewell Valley",
+    "logo_url": "https://nj.vsand-static.com/Logos/6244.png",
+    "hss_path": "/school/pennington-hopewell-valley"
   },
   "montgomery": {
-    "local": "assets/logos/montgomery-initials.png",
-    "source": "initials-badge"
+    "local": "assets/logos/montgomery.png",
+    "source": "highschoolsports.nj.com",
+    "name": "Montgomery",
+    "logo_url": "https://nj.vsand-static.com/Logos/3940.png",
+    "hss_path": "/school/skillman-montgomery"
+  },
+  "allentown": {
+    "name": "Allentown",
+    "logo_url": "https://nj.vsand-static.com/Logos/2554.png",
+    "local": "assets/logos/allentown.png",
+    "hss_path": "/school/allentown-allentown",
+    "source": "highschoolsports.nj.com"
+  },
+  "barnegat": {
+    "name": "Barnegat",
+    "logo_url": "https://nj.vsand-static.com/Logos/2622.png",
+    "local": "assets/logos/barnegat.png",
+    "hss_path": "/school/barnegat-barnegat",
+    "source": "highschoolsports.nj.com"
+  },
+  "bordentown": {
+    "name": "Bordentown",
+    "logo_url": "https://nj.vsand-static.com/Logos/2692.png",
+    "local": "assets/logos/bordentown.png",
+    "hss_path": "/school/bordentown-bordentown",
+    "source": "highschoolsports.nj.com"
+  },
+  "brick-memorial": {
+    "name": "Brick Memorial",
+    "logo_url": "https://nj.vsand-static.com/Logos/2712.png",
+    "local": "assets/logos/brick-memorial.png",
+    "hss_path": "/school/brick-brick-memorial",
+    "source": "highschoolsports.nj.com"
+  },
+  "burlington-township": {
+    "name": "Burlington Township",
+    "logo_url": "https://nj.vsand-static.com/Logos/2742.png",
+    "local": "assets/logos/burlington-township.png",
+    "hss_path": "/school/burlington-twp-burlington-township",
+    "source": "highschoolsports.nj.com"
+  },
+  "clearview": {
+    "name": "Clearview",
+    "logo_url": "https://nj.vsand-static.com/Logos/2861.png",
+    "local": "assets/logos/clearview.png",
+    "hss_path": "/school/mullica-hill-clearview",
+    "source": "highschoolsports.nj.com"
+  },
+  "cranford": {
+    "name": "Cranford",
+    "logo_url": "https://nj.vsand-static.com/Logos/2916.png",
+    "local": "assets/logos/cranford.png",
+    "hss_path": "/school/cranford-cranford",
+    "source": "highschoolsports.nj.com"
+  },
+  "delbarton": {
+    "name": "Delbarton",
+    "logo_url": "https://nj.vsand-static.com/Logos/6255.png",
+    "local": "assets/logos/delbarton.png",
+    "hss_path": "/school/morristown-delbarton",
+    "source": "highschoolsports.nj.com"
+  },
+  "don-bosco-prep": {
+    "name": "Don Bosco Prep",
+    "logo_url": "https://nj.vsand-static.com/Logos/5102.png",
+    "local": "assets/logos/don-bosco-prep.png",
+    "hss_path": "/school/ramsey-don-bosco-prep",
+    "source": "highschoolsports.nj.com"
+  },
+  "egg-harbor": {
+    "name": "Egg Harbor",
+    "logo_url": "https://nj.vsand-static.com/Logos/3042.png",
+    "local": "assets/logos/egg-harbor.png",
+    "hss_path": "/school/egg-harbor-twp-egg-harbor",
+    "source": "highschoolsports.nj.com"
+  },
+  "gateway": {
+    "name": "Gateway",
+    "logo_url": "https://nj.vsand-static.com/Logos/3209.png",
+    "local": "assets/logos/gateway.png",
+    "hss_path": "/school/woodbury-hts-gateway",
+    "source": "highschoolsports.nj.com"
+  },
+  "haddon-heights": {
+    "name": "Haddon Heights",
+    "logo_url": "https://nj.vsand-static.com/Logos/3290.png",
+    "local": "assets/logos/haddon-heights.png",
+    "hss_path": "/school/haddon-heights-haddon-heights",
+    "source": "highschoolsports.nj.com"
+  },
+  "hammonton": {
+    "name": "Hammonton",
+    "logo_url": "https://nj.vsand-static.com/Logos/3305.png",
+    "local": "assets/logos/hammonton.png",
+    "hss_path": "/school/hammonton-hammonton",
+    "source": "highschoolsports.nj.com"
+  },
+  "high-point": {
+    "name": "High Point Regional",
+    "logo_url": "https://nj.vsand-static.com/Logos/3371.png",
+    "local": "assets/logos/high-point.png",
+    "hss_path": "/school/sussex-high-point",
+    "source": "highschoolsports.nj.com"
+  },
+  "holy-cross-prep": {
+    "name": "Holy Cross Prep",
+    "logo_url": "https://nj.vsand-static.com/Logos/5161.png",
+    "local": "assets/logos/holy-cross-prep.png",
+    "hss_path": "/school/delran-holy-cross-prep",
+    "source": "highschoolsports.nj.com"
+  },
+  "kingsway": {
+    "name": "Kingsway",
+    "logo_url": "https://nj.vsand-static.com/Logos/3583.png",
+    "local": "assets/logos/kingsway.png",
+    "hss_path": "/school/woolwich-twp-kingsway",
+    "source": "highschoolsports.nj.com"
+  },
+  "lower-cape-may": {
+    "name": "Lower Cape May",
+    "logo_url": "https://nj.vsand-static.com/Logos/3731.png",
+    "local": "assets/logos/lower-cape-may.png",
+    "hss_path": "/school/erma-lower-cape-may",
+    "source": "highschoolsports.nj.com"
+  },
+  "maple-shade": {
+    "name": "Maple Shade",
+    "logo_url": "https://nj.vsand-static.com/Logos/3778.png",
+    "local": "assets/logos/maple-shade.png",
+    "hss_path": "/school/maple-shade-maple-shade",
+    "source": "highschoolsports.nj.com"
+  },
+  "millville": {
+    "name": "Millville",
+    "logo_url": "https://nj.vsand-static.com/Logos/3922.png",
+    "local": "assets/logos/millville.png",
+    "hss_path": "/school/millville-millville",
+    "source": "highschoolsports.nj.com"
+  },
+  "monroe": {
+    "name": "Monroe",
+    "logo_url": "https://nj.vsand-static.com/Logos/3937.png",
+    "local": "assets/logos/monroe.png",
+    "hss_path": "/school/monroe-twp-monroe",
+    "source": "highschoolsports.nj.com"
+  },
+  "mount-olive": {
+    "name": "Mount Olive",
+    "logo_url": "https://nj.vsand-static.com/Logos/3961.png",
+    "local": "assets/logos/mount-olive.png",
+    "hss_path": "/school/flanders-mount-olive",
+    "source": "highschoolsports.nj.com"
+  },
+  "north-hunterdon": {
+    "name": "North Hunterdon",
+    "logo_url": "https://nj.vsand-static.com/Logos/4042.png",
+    "local": "assets/logos/north-hunterdon.png",
+    "hss_path": "/school/annandale-north-hunterdon",
+    "source": "highschoolsports.nj.com"
+  },
+  "oakcrest": {
+    "name": "Oakcrest",
+    "logo_url": "https://nj.vsand-static.com/Logos/4193.png",
+    "local": "assets/logos/oakcrest.png",
+    "hss_path": "/school/mays-landing-oakcrest",
+    "source": "highschoolsports.nj.com"
+  },
+  "old-bridge": {
+    "name": "Old Bridge",
+    "logo_url": "https://nj.vsand-static.com/Logos/4212.png",
+    "local": "assets/logos/old-bridge.png",
+    "hss_path": "/school/matawan-old-bridge",
+    "source": "highschoolsports.nj.com"
+  },
+  "palmyra": {
+    "name": "Palmyra",
+    "logo_url": "https://nj.vsand-static.com/Logos/4237.png",
+    "local": "assets/logos/palmyra.png",
+    "hss_path": "/school/palmyra-palmyra",
+    "source": "highschoolsports.nj.com"
+  },
+  "passaic-valley": {
+    "name": "Passaic Valley",
+    "logo_url": "https://nj.vsand-static.com/Logos/4264.png",
+    "local": "assets/logos/passaic-valley.png",
+    "hss_path": "/school/little-falls-passaic-valley",
+    "source": "highschoolsports.nj.com"
+  },
+  "peddie": {
+    "name": "Peddie School",
+    "logo_url": "https://nj.vsand-static.com/Logos/5526.png",
+    "local": "assets/logos/peddie.png",
+    "hss_path": "/school/hightstown-peddie",
+    "source": "highschoolsports.nj.com"
+  },
+  "pennsville": {
+    "name": "Pennsville",
+    "logo_url": "https://nj.vsand-static.com/Logos/4282.png",
+    "local": "assets/logos/pennsville.png",
+    "hss_path": "/school/pennsville-pennsville",
+    "source": "highschoolsports.nj.com"
+  },
+  "pinelands": {
+    "name": "Pinelands",
+    "logo_url": "https://nj.vsand-static.com/Logos/4303.png",
+    "local": "assets/logos/pinelands.png",
+    "hss_path": "/school/tuckerton-pinelands",
+    "source": "highschoolsports.nj.com"
+  },
+  "raritan": {
+    "name": "Raritan",
+    "logo_url": "https://nj.vsand-static.com/Logos/4364.png",
+    "local": "assets/logos/raritan.png",
+    "hss_path": "/school/hazlet-raritan",
+    "source": "highschoolsports.nj.com"
+  },
+  "southern": {
+    "name": "Southern",
+    "logo_url": "https://nj.vsand-static.com/Logos/4572.png",
+    "local": "assets/logos/southern.png",
+    "hss_path": "/school/manahawkin-southern",
+    "source": "highschoolsports.nj.com"
+  },
+  "st-augustine": {
+    "name": "St Augustine",
+    "logo_url": "https://nj.vsand-static.com/Logos/4976.png",
+    "local": "assets/logos/st-augustine.png",
+    "hss_path": "/school/richland-st-augustine",
+    "source": "highschoolsports.nj.com"
+  },
+  "steinert": {
+    "name": "Steinert",
+    "logo_url": "https://nj.vsand-static.com/Logos/3300.png",
+    "local": "assets/logos/steinert.png",
+    "hss_path": "/school/hamilton-steinert",
+    "source": "highschoolsports.nj.com"
+  },
+  "sterling": {
+    "name": "Sterling",
+    "logo_url": "https://nj.vsand-static.com/Logos/4594.png",
+    "local": "assets/logos/sterling.png",
+    "hss_path": "/school/somerdale-sterling",
+    "source": "highschoolsports.nj.com"
+  },
+  "toms-river-south": {
+    "name": "Toms River South",
+    "logo_url": "https://nj.vsand-static.com/Logos/4687.png",
+    "local": "assets/logos/toms-river-south.png",
+    "hss_path": "/school/toms-river-toms-river-south",
+    "source": "highschoolsports.nj.com"
+  },
+  "williamstown": {
+    "name": "Williamstown",
+    "logo_url": "https://nj.vsand-static.com/Logos/4910.png",
+    "local": "assets/logos/williamstown.png",
+    "hss_path": "/school/williamstown-williamstown",
+    "source": "highschoolsports.nj.com"
   }
 }

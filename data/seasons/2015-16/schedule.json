@@ -71,9 +71,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "steinert",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3300.png",
+      "opponent_logo_local": "assets/logos/steinert.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -131,9 +131,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "camden",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/camden-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2761.png",
+      "opponent_logo_local": "assets/logos/camden.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -271,9 +271,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "hammonton",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3305.png",
+      "opponent_logo_local": "assets/logos/hammonton.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -311,9 +311,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "gateway",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3209.png",
+      "opponent_logo_local": "assets/logos/gateway.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -371,9 +371,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "winslow",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/winslow-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
+      "opponent_logo_local": "assets/logos/winslow.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -391,9 +391,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "holy-cross",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/5161.png",
+      "opponent_logo_local": "assets/logos/holy-cross-prep.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -451,9 +451,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "toms-river-south",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4687.png",
+      "opponent_logo_local": "assets/logos/toms-river-south.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -491,9 +491,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "montgomery",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3940.png",
+      "opponent_logo_local": "assets/logos/montgomery.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -511,9 +511,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "hopewell-valley",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/6244.png",
+      "opponent_logo_local": "assets/logos/hopewell-valley.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -531,9 +531,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "monroe",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3937.png",
+      "opponent_logo_local": "assets/logos/monroe.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {

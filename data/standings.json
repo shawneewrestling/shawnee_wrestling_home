@@ -218,8 +218,8 @@
           "division_record": "1-5",
           "division_pct": 0.167,
           "team_slug": "winslow",
-          "logo_local": "assets/logos/winslow-initials.png",
-          "logo": null,
+          "logo_local": "assets/logos/winslow.png",
+          "logo": "https://nj.vsand-static.com/Logos/4927.png",
           "is_shawnee": false,
           "rank": 6
         },
@@ -231,8 +231,8 @@
           "division_record": "0-6",
           "division_pct": 0.0,
           "team_slug": "camden",
-          "logo_local": "assets/logos/camden-initials.png",
-          "logo": null,
+          "logo_local": "assets/logos/camden.png",
+          "logo": "https://nj.vsand-static.com/Logos/2761.png",
           "is_shawnee": false,
           "rank": 7
         }

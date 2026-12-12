@@ -111,9 +111,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "millville",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3922.png",
+      "opponent_logo_local": "assets/logos/millville.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -151,9 +151,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "camden",
-      "opponent_logo": null,
-      "opponent_logo_local": "assets/logos/camden-initials.png",
-      "logo_source": "initials-badge",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/2761.png",
+      "opponent_logo_local": "assets/logos/camden.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {
@@ -291,9 +291,9 @@
       "status": "final",
       "completed": true,
       "opponent_slug": "haddon-heights",
-      "opponent_logo": null,
-      "opponent_logo_local": null,
-      "logo_source": null,
+      "opponent_logo": "https://nj.vsand-static.com/Logos/3290.png",
+      "opponent_logo_local": "assets/logos/haddon-heights.png",
+      "logo_source": "highschoolsports.nj.com",
       "source": "NJ.com"
     },
     {

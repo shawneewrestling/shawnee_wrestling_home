@@ -88,8 +88,8 @@
       "opponent": "Winslow Twp",
       "score": "63-6",
       "result": "W",
-      "opponent_logo_local": null,
-      "opponent_logo": null,
+      "opponent_logo_local": "assets/logos/winslow.png",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
       "score_shawnee": 63,
       "score_opp": 6,
       "cumulative_record": "3-2"
@@ -222,8 +222,8 @@
       "opponent": "Winslow Twp",
       "score": "63-6",
       "result": "W",
-      "opponent_logo_local": null,
-      "opponent_logo": null,
+      "opponent_logo_local": "assets/logos/winslow.png",
+      "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
       "score_shawnee": 63,
       "score_opp": 6,
       "cumulative_record": "3-2"
