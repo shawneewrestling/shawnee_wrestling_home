@@ -1,136 +1,226 @@
 {
   "schema_version": 1,
-  "season": "2026-27",
+  "season": "2026-2027",
   "season_id": "95515140",
-  "updated_at": "2026-11-21T07:57:57-05:00",
-  "derivation": "kickoff_returners",
-  "derivation_note": "Preseason 2026-27: returning 2025-26 starters rematched to the 2026-27 roster (graduates removed). W-L 0-0 until varsity duals. Rebuilt from dual bouts once the season starts; coach overrides win.",
+  "updated_at": "2026-12-12T14:19:40-05:00",
+  "derivation": "dual_bouts",
+  "derivation_note": "Built from Varsity dual bout appearances (most-frequent weight).",
   "counts": {
-    "auto": 10,
-    "total": 10,
+    "auto": 15,
+    "total": 15,
     "excluded": 0,
-    "full_roster": 51
+    "full_roster": 54
   },
   "wrestlers": [
     {
-      "wrestler_id": "41527129132",
-      "name": "Daniel Fitzpatrick",
+      "wrestler_id": "44446022132",
+      "name": "Nathan Worhach",
       "weight": "106",
-      "grade": "So.",
-      "wins": 0,
+      "grade": "Fr.",
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "106": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
-      "wrestler_id": "41527125132",
-      "name": "Matt Hart",
+      "wrestler_id": "44362641132",
+      "name": "Owen Cutler",
       "weight": "113",
-      "grade": "Jr.",
-      "wins": 0,
+      "grade": "Fr.",
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "113": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
-      "wrestler_id": "41527134132",
-      "name": "Brayden Inman",
-      "weight": "132",
-      "grade": "So.",
-      "wins": 0,
+      "wrestler_id": "41527113132",
+      "name": "Anthony Blahut",
+      "weight": "120",
+      "grade": "Jr.",
+      "wins": 1,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 1,
+      "weight_counts": {
+        "120": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "44446007132",
+      "name": "Joseph Simak",
+      "weight": "120",
+      "grade": "Fr.",
+      "wins": 1,
+      "losses": 0,
+      "varsity_bouts": 1,
+      "weight_counts": {
+        "120": 1
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "41527111132",
+      "name": "Nathan Hunnewell",
+      "weight": "126",
+      "grade": "Sr.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "126": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "41527105132",
+      "name": "Michael Hart",
+      "weight": "132",
+      "grade": "Sr.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "132": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "41527121132",
+      "name": "Leeland Rogers",
+      "weight": "138",
+      "grade": "Jr.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "138": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "41527110132",
+      "name": "Ryan Hoerst",
+      "weight": "144",
+      "grade": "Sr.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "144": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
       "wrestler_id": "41527119132",
       "name": "Oleksandr `Sasha` Yurovskyi",
-      "weight": "144",
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
-    },
-    {
-      "wrestler_id": "41527147132",
-      "name": "Kellan McDonough",
       "weight": "150",
-      "grade": "So.",
-      "wins": 0,
+      "grade": "Jr.",
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "150": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
-      "wrestler_id": "41527141132",
-      "name": "Gabriel Evans",
+      "wrestler_id": "41527134132",
+      "name": "Brayden Inman",
       "weight": "157",
-      "grade": "Jr.",
-      "wins": 0,
+      "grade": "So.",
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "157": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
       "wrestler_id": "41527109132",
       "name": "Max Spitznas",
       "weight": "165",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "165": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
-      "wrestler_id": "41527116132",
-      "name": "Jacobs Rodriguez",
-      "weight": "190",
-      "grade": "Jr.",
-      "wins": 0,
+      "wrestler_id": "41527108132",
+      "name": "Trevor Sieben",
+      "weight": "175",
+      "grade": "Sr.",
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "175": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
+    },
+    {
+      "wrestler_id": "41527106132",
+      "name": "Robert Lane",
+      "weight": "190",
+      "grade": "Sr.",
+      "wins": 2,
+      "losses": 0,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "190": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
       "wrestler_id": "41527107132",
       "name": "William (Liam) McSorley",
       "weight": "215",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "215": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     },
     {
       "wrestler_id": "41527124132",
       "name": "Collin McHugh",
       "weight": "285",
       "grade": "Sr.",
-      "wins": 0,
-      "losses": 0,
-      "varsity_bouts": 0,
-      "weight_counts": {},
-      "source": "kickoff_returner",
-      "starter": true
+      "wins": 1,
+      "losses": 1,
+      "varsity_bouts": 2,
+      "weight_counts": {
+        "285": 2
+      },
+      "source": "dual_bouts",
+      "starter": false
     }
   ]
 }

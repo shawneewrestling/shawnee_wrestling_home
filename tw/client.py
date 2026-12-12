@@ -173,6 +173,38 @@ class TwClient:
         data = self.ajax("getTeamSchedule", teamId=team_id or self.team_id, parentEventId=event_id)
         return data if isinstance(data, list) else []
 
+
+    def get_dual_matches(self, dual_id: str) -> List[List[Any]]:
+        """Bout grid for one dual (DualMatches.jsp), including forfeits.
+
+        Rows: [0] match id, [2] weight, [4] win type, [7] winner team pts, [9] winning side (1/2),
+        [10:13] side-1 match pts, [13:16] side-2 match pts, [16] fall seconds,
+        [21..24] side-1 first/last/team/abbr, [25..28] side-2 first/last/team/abbr, [29] win type label.
+        """
+        dual_id = str(dual_id or "").strip()
+        if not dual_id:
+            return []
+        page = "DualMatches.jsp"
+        r = self.session.get(
+            f"{LOAD_BALANCE}?seasonId={self.season_id}&gbId={self.gb_id}&pageName={page}",
+            timeout=self.timeout,
+        )
+        m = re.search(r'action = "\./(MainFrame\.jsp[^"]+)"', r.text)
+        if r.status_code != 200 or not m:
+            raise TwClientError("LoadBalance shell for DualMatches had no MainFrame action")
+        form = {
+            "seasonId": self.season_id, "gbId": self.gb_id, "uname": "",
+            "myTrackId": "", "pageName": page, "hideFrame": "",
+            "wrestlerId": "", "dualId": dual_id, "teamId": "", "eventId": "",
+        }
+        r2 = self.session.post(f"{TW_ORIGIN}/tw/seasons/{m.group(1)}", data=form, timeout=self.timeout)
+        f = re.search(r"(DualMatches\.jsp[^'\"]*twSessionId=\w+)", r2.text)
+        if not f:
+            return []
+        r3 = self.session.get(f"{TW_ORIGIN}/tw/seasons/{f.group(1)}", timeout=self.timeout)
+        from tournament_results import extract_init_datagrid
+        return extract_init_datagrid(r3.text)
+
     def get_wrestlers(self) -> List[Any]:
         data = self.ajax("getWrestlers")
         if data is None:

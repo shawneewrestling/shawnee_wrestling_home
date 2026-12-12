@@ -43,35 +43,9 @@
       "has_prestige": false,
       "unknown_seasons": []
     },
-    "41527151132": {
-      "wrestler_id": "41527151132",
-      "name": "Veliz-Velasquez Carlos",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
     "41527145132": {
       "wrestler_id": "41527145132",
       "name": "Logan Cino",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527144132": {
-      "wrestler_id": "41527144132",
-      "name": "Romeo Cline",
       "prestige_points": 0,
       "advancement": null,
       "season": null,
@@ -95,35 +69,9 @@
       "has_prestige": false,
       "unknown_seasons": []
     },
-    "41527114132": {
-      "wrestler_id": "41527114132",
-      "name": "Jadiel Esquivel",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
     "41527141132": {
       "wrestler_id": "41527141132",
       "name": "Gabriel Evans",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527142132": {
-      "wrestler_id": "41527142132",
-      "name": "Ranger Fest",
       "prestige_points": 0,
       "advancement": null,
       "season": null,
@@ -320,19 +268,6 @@
       "has_prestige": true,
       "unknown_seasons": []
     },
-    "41527133132": {
-      "wrestler_id": "41527133132",
-      "name": "Domenico Incollingo",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
     "41527134132": {
       "wrestler_id": "41527134132",
       "name": "Brayden Inman",
@@ -368,32 +303,6 @@
         }
       ]
     },
-    "41527152132": {
-      "wrestler_id": "41527152132",
-      "name": "Walter Johnson",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527154132": {
-      "wrestler_id": "41527154132",
-      "name": "Brandon Kelly",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
     "41527106132": {
       "wrestler_id": "41527106132",
       "name": "Robert Lane",
@@ -407,35 +316,9 @@
       "has_prestige": false,
       "unknown_seasons": []
     },
-    "41527135132": {
-      "wrestler_id": "41527135132",
-      "name": "Giovanni Lopez",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
     "41527150132": {
       "wrestler_id": "41527150132",
       "name": "William Mays",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527147132": {
-      "wrestler_id": "41527147132",
-      "name": "Kellan McDonough",
       "prestige_points": 0,
       "advancement": null,
       "season": null,
@@ -606,32 +489,6 @@
       "has_prestige": false,
       "unknown_seasons": []
     },
-    "41527112132": {
-      "wrestler_id": "41527112132",
-      "name": "Rhys Pritchard",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527148132": {
-      "wrestler_id": "41527148132",
-      "name": "Charles Pulaski",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
     "41527143132": {
       "wrestler_id": "41527143132",
       "name": "Brodie Regan",
@@ -648,19 +505,6 @@
     "41527118132": {
       "wrestler_id": "41527118132",
       "name": "Brian Reice",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527138132": {
-      "wrestler_id": "41527138132",
-      "name": "Logan Reice",
       "prestige_points": 0,
       "advancement": null,
       "season": null,
@@ -710,32 +554,6 @@
         }
       ],
       "has_prestige": true,
-      "unknown_seasons": []
-    },
-    "41527122132": {
-      "wrestler_id": "41527122132",
-      "name": "Eli Sauler",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
-      "unknown_seasons": []
-    },
-    "41527139132": {
-      "wrestler_id": "41527139132",
-      "name": "Arjun Shah",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
       "unknown_seasons": []
     },
     "41527108132": {
@@ -842,19 +660,6 @@
         }
       ],
       "has_prestige": true,
-      "unknown_seasons": []
-    },
-    "41527128132": {
-      "wrestler_id": "41527128132",
-      "name": "Cooper Stauss",
-      "prestige_points": 0,
-      "advancement": null,
-      "season": null,
-      "award_name": null,
-      "inferred": false,
-      "source": "career_best_njsiaa",
-      "recognitions": [],
-      "has_prestige": false,
       "unknown_seasons": []
     },
     "41527140132": {

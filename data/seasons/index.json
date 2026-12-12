@@ -1,12 +1,12 @@
 {
   "default": "2026-27",
-  "generated_at": "2026-11-01T13:20:08-05:00",
+  "generated_at": "2026-12-12T14:20:11-05:00",
   "seasons": [
     {
       "id": "2026-27",
       "label": "2026-2027 Season",
       "path": "data/seasons/2026-27",
-      "status": "preseason"
+      "status": "in_season"
     },
     {
       "id": "2025-26",

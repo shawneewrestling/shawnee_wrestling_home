@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-12T11:04:47-05:00",
+  "updated_at": "2026-12-12T14:19:40-05:00",
   "weight_classes": [
     "106",
     "113",
@@ -47,25 +47,11 @@
       "label": "Jack Caldwell (Jr.)"
     },
     {
-      "wrestler_id": "41527151132",
-      "name": "Veliz-Velasquez Carlos",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Veliz-Velasquez Carlos (So.)"
-    },
-    {
       "wrestler_id": "41527145132",
       "name": "Logan Cino",
       "grade": "So.",
       "roster_weight": "215",
       "label": "Logan Cino (So.)"
-    },
-    {
-      "wrestler_id": "41527144132",
-      "name": "Romeo Cline",
-      "grade": "Jr.",
-      "roster_weight": null,
-      "label": "Romeo Cline (Jr.)"
     },
     {
       "wrestler_id": "41527146132",
@@ -117,25 +103,11 @@
       "label": "Landon Ericsen (Jr.)"
     },
     {
-      "wrestler_id": "41527114132",
-      "name": "Jadiel Esquivel",
-      "grade": "Jr.",
-      "roster_weight": null,
-      "label": "Jadiel Esquivel (Jr.)"
-    },
-    {
       "wrestler_id": "41527141132",
       "name": "Gabriel Evans",
       "grade": "Jr.",
       "roster_weight": "157",
       "label": "Gabriel Evans (Jr.)"
-    },
-    {
-      "wrestler_id": "41527142132",
-      "name": "Ranger Fest",
-      "grade": "Jr.",
-      "roster_weight": null,
-      "label": "Ranger Fest (Jr.)"
     },
     {
       "wrestler_id": "41527129132",
@@ -215,13 +187,6 @@
       "label": "Nathan Hunnewell (Sr.)"
     },
     {
-      "wrestler_id": "41527133132",
-      "name": "Domenico Incollingo",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Domenico Incollingo (So.)"
-    },
-    {
       "wrestler_id": "41527134132",
       "name": "Brayden Inman",
       "grade": "So.",
@@ -234,20 +199,6 @@
       "grade": "So.",
       "roster_weight": "106",
       "label": "Leonardo Jedwabny (So.)"
-    },
-    {
-      "wrestler_id": "41527152132",
-      "name": "Walter Johnson",
-      "grade": "Jr.",
-      "roster_weight": null,
-      "label": "Walter Johnson (Jr.)"
-    },
-    {
-      "wrestler_id": "41527154132",
-      "name": "Brandon Kelly",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Brandon Kelly (So.)"
     },
     {
       "wrestler_id": "44445872132",
@@ -271,13 +222,6 @@
       "label": "Jackson Loev (Fr.)"
     },
     {
-      "wrestler_id": "41527135132",
-      "name": "Giovanni Lopez",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Giovanni Lopez (So.)"
-    },
-    {
       "wrestler_id": "44445954132",
       "name": "Kyle Masci",
       "grade": "Fr.",
@@ -297,13 +241,6 @@
       "grade": "Jr.",
       "roster_weight": "157",
       "label": "William Mays (Jr.)"
-    },
-    {
-      "wrestler_id": "41527147132",
-      "name": "Kellan McDonough",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Kellan McDonough (So.)"
     },
     {
       "wrestler_id": "41527124132",
@@ -376,20 +313,6 @@
       "label": "Jack Potter (Sr.)"
     },
     {
-      "wrestler_id": "41527112132",
-      "name": "Rhys Pritchard",
-      "grade": "Sr.",
-      "roster_weight": null,
-      "label": "Rhys Pritchard (Sr.)"
-    },
-    {
-      "wrestler_id": "41527148132",
-      "name": "Charles Pulaski",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Charles Pulaski (So.)"
-    },
-    {
       "wrestler_id": "41527143132",
       "name": "Brodie Regan",
       "grade": "Jr.",
@@ -404,13 +327,6 @@
       "label": "Brian Reice (Jr.)"
     },
     {
-      "wrestler_id": "41527138132",
-      "name": "Logan Reice",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Logan Reice (So.)"
-    },
-    {
       "wrestler_id": "41527116132",
       "name": "Jacobs Rodriguez",
       "grade": "Jr.",
@@ -423,20 +339,6 @@
       "grade": "Jr.",
       "roster_weight": "144",
       "label": "Leeland Rogers (Jr.)"
-    },
-    {
-      "wrestler_id": "41527122132",
-      "name": "Eli Sauler",
-      "grade": "Jr.",
-      "roster_weight": null,
-      "label": "Eli Sauler (Jr.)"
-    },
-    {
-      "wrestler_id": "41527139132",
-      "name": "Arjun Shah",
-      "grade": "So.",
-      "roster_weight": null,
-      "label": "Arjun Shah (So.)"
     },
     {
       "wrestler_id": "41527108132",
@@ -472,13 +374,6 @@
       "grade": "Sr.",
       "roster_weight": "165",
       "label": "Max Spitznas (Sr.)"
-    },
-    {
-      "wrestler_id": "41527128132",
-      "name": "Cooper Stauss",
-      "grade": "Jr.",
-      "roster_weight": null,
-      "label": "Cooper Stauss (Jr.)"
     },
     {
       "wrestler_id": "41527140132",

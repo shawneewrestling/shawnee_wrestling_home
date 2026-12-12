@@ -6,8 +6,8 @@
     "season_id": "95515140",
     "team_id": "1912611150",
     "gb_id": "36",
-    "dual_record": "0-0",
-    "generated_at": "2026-11-01T13:20:08-05:00",
+    "dual_record": "2-0",
+    "generated_at": "2026-12-12T14:20:11-05:00",
     "timezone": "America/New_York",
     "sources": {
       "schedule": "Trackwrestling getTeamSchedule (server-side Ajax)",
@@ -18,16 +18,19 @@
       "Bout-level dual grids require EventMatches HTML captures",
       "NJSIAA placements require District/Region/State captures or paste"
     ],
-    "mode": "preseason",
+    "mode": "in_season",
     "season_short": "2026-27",
-    "status": "preseason",
-    "season_status": "preseason",
+    "status": "in_season",
+    "season_status": "in_season",
     "kickoff": {
       "branch": "season-2026-27-kickoff-test",
       "applied_at": "2026-11-01T13:20:08-05:00",
       "prior_season_archived": "2025-26"
     },
-    "roster_count": 69
+    "roster_count": 54,
+    "conference_record": "0-0",
+    "home_record": "0-0",
+    "away_record": "2-0"
   },
   "roster": [
     {
@@ -37,13 +40,16 @@
       "last_name": "Blahut",
       "weight": "120",
       "grade": "Jr.",
-      "wins": 0,
+      "wins": 1,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 1,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "120"
+      ]
     },
     {
       "wrestler_id": "41527126132",
@@ -76,42 +82,12 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527151132",
-      "name": "Veliz-Velasquez Carlos",
-      "first_name": "Veliz-Velasquez",
-      "last_name": "Carlos",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527145132",
       "name": "Logan Cino",
       "first_name": "Logan",
       "last_name": "Cino",
       "weight": "215",
       "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527144132",
-      "name": "Romeo Cline",
-      "first_name": "Romeo",
-      "last_name": "Cline",
-      "weight": null,
-      "grade": "Jr.",
       "wins": 0,
       "losses": 0,
       "gender": "M",
@@ -136,41 +112,11 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527114132",
-      "name": "Jadiel Esquivel",
-      "first_name": "Jadiel",
-      "last_name": "Esquivel",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527141132",
       "name": "Gabriel Evans",
       "first_name": "Gabriel",
       "last_name": "Evans",
       "weight": "157",
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527142132",
-      "name": "Ranger Fest",
-      "first_name": "Ranger",
-      "last_name": "Fest",
-      "weight": null,
       "grade": "Jr.",
       "wins": 0,
       "losses": 0,
@@ -247,13 +193,16 @@
       "last_name": "Hart",
       "weight": "132",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 2,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "132"
+      ]
     },
     {
       "wrestler_id": "41527123132",
@@ -277,14 +226,17 @@
       "last_name": "Hoerst",
       "weight": "144",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/ryan-hoerst.jpg"
+      "pins": 0,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 1,
+      "photo": "assets/img/roster/ryan-hoerst.jpg",
+      "weights_wrestled": [
+        "144"
+      ]
     },
     {
       "wrestler_id": "41527132132",
@@ -308,28 +260,16 @@
       "last_name": "Hunnewell",
       "weight": "132",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527133132",
-      "name": "Domenico Incollingo",
-      "first_name": "Domenico",
-      "last_name": "Incollingo",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 2,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "126"
+      ]
     },
     {
       "wrestler_id": "41527134132",
@@ -338,43 +278,16 @@
       "last_name": "Inman",
       "weight": "150",
       "grade": "So.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527152132",
-      "name": "Walter Johnson",
-      "first_name": "Walter",
-      "last_name": "Johnson",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527154132",
-      "name": "Brandon Kelly",
-      "first_name": "Brandon",
-      "last_name": "Kelly",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 1,
+      "tech_falls": 1,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "157"
+      ]
     },
     {
       "wrestler_id": "41527106132",
@@ -383,28 +296,16 @@
       "last_name": "Lane",
       "weight": "215",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527135132",
-      "name": "Giovanni Lopez",
-      "first_name": "Giovanni",
-      "last_name": "Lopez",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 0,
+      "tech_falls": 1,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "190"
+      ]
     },
     {
       "wrestler_id": "41527150132",
@@ -422,35 +323,23 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527147132",
-      "name": "Kellan McDonough",
-      "first_name": "Kellan",
-      "last_name": "McDonough",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527124132",
       "name": "Collin McHugh",
       "first_name": "Collin",
       "last_name": "McHugh",
       "weight": "285",
       "grade": "Sr.",
-      "wins": 0,
-      "losses": 0,
+      "wins": 1,
+      "losses": 1,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/collin-mchugh.jpg"
+      "pins": 0,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "photo": "assets/img/roster/collin-mchugh.jpg",
+      "weights_wrestled": [
+        "285"
+      ]
     },
     {
       "wrestler_id": "41527107132",
@@ -459,14 +348,17 @@
       "last_name": "McSorley",
       "weight": "215",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/william-liam-mcsorley.jpg"
+      "pins": 2,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "photo": "assets/img/roster/william-liam-mcsorley.jpg",
+      "weights_wrestled": [
+        "215"
+      ]
     },
     {
       "wrestler_id": "41527136132",
@@ -544,36 +436,6 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527112132",
-      "name": "Rhys Pritchard",
-      "first_name": "Rhys",
-      "last_name": "Pritchard",
-      "weight": null,
-      "grade": "Sr.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527148132",
-      "name": "Charles Pulaski",
-      "first_name": "Charles",
-      "last_name": "Pulaski",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527143132",
       "name": "Brodie Regan",
       "first_name": "Brodie",
@@ -604,21 +466,6 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527138132",
-      "name": "Logan Reice",
-      "first_name": "Logan",
-      "last_name": "Reice",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527116132",
       "name": "Jacobs Rodriguez",
       "first_name": "Jacobs",
@@ -640,44 +487,17 @@
       "last_name": "Rogers",
       "weight": "144",
       "grade": "Jr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/leeland-rogers.jpg"
-    },
-    {
-      "wrestler_id": "41527122132",
-      "name": "Eli Sauler",
-      "first_name": "Eli",
-      "last_name": "Sauler",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527139132",
-      "name": "Arjun Shah",
-      "first_name": "Arjun",
-      "last_name": "Shah",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 0,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 1,
+      "photo": "assets/img/roster/leeland-rogers.jpg",
+      "weights_wrestled": [
+        "138"
+      ]
     },
     {
       "wrestler_id": "41527108132",
@@ -686,14 +506,17 @@
       "last_name": "Sieben",
       "weight": "165",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/trevor-sieben.jpg"
+      "pins": 2,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "photo": "assets/img/roster/trevor-sieben.jpg",
+      "weights_wrestled": [
+        "175"
+      ]
     },
     {
       "wrestler_id": "41527120132",
@@ -732,29 +555,17 @@
       "last_name": "Spitznas",
       "weight": "165",
       "grade": "Sr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/max-spitznas.jpg"
-    },
-    {
-      "wrestler_id": "41527128132",
-      "name": "Cooper Stauss",
-      "first_name": "Cooper",
-      "last_name": "Stauss",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 2,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "photo": "assets/img/roster/max-spitznas.jpg",
+      "weights_wrestled": [
+        "165"
+      ]
     },
     {
       "wrestler_id": "41527140132",
@@ -778,14 +589,17 @@
       "last_name": "Yurovskyi",
       "weight": "157",
       "grade": "Jr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null,
-      "photo": "assets/img/roster/oleksandr-sasha-yurovskyi.jpg"
+      "pins": 0,
+      "tech_falls": 0,
+      "major_decisions": 1,
+      "decisions": 0,
+      "photo": "assets/img/roster/oleksandr-sasha-yurovskyi.jpg",
+      "weights_wrestled": [
+        "150"
+      ]
     },
     {
       "wrestler_id": "44362641132",
@@ -794,13 +608,16 @@
       "last_name": "Cutler",
       "weight": "120",
       "grade": "Fr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 1,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "113"
+      ]
     },
     {
       "wrestler_id": "44446038132",
@@ -1049,13 +866,16 @@
       "last_name": "Simak",
       "weight": "126",
       "grade": "Fr.",
-      "wins": 0,
+      "wins": 1,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 0,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "120"
+      ]
     },
     {
       "wrestler_id": "44446022132",
@@ -1064,13 +884,16 @@
       "last_name": "Worhach",
       "weight": "106",
       "grade": "Fr.",
-      "wins": 0,
+      "wins": 2,
       "losses": 0,
       "gender": "M",
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
+      "pins": 0,
+      "tech_falls": 0,
+      "major_decisions": 0,
+      "decisions": 0,
+      "weights_wrestled": [
+        "106"
+      ]
     }
   ],
   "schedule": [
@@ -1085,18 +908,20 @@
       "home_away": "event",
       "level": "Varsity",
       "event_kind": "Y",
-      "status": "scheduled",
-      "completed": false,
+      "status": "final",
+      "completed": true,
       "filter_opponent": "Winslow",
+      "expandable": true,
+      "tournament_key": "10979561132",
       "opponent": "Winslow",
       "parent_event_id": "10979561132",
       "multi_meet": true,
       "split": true,
       "split_note": "Part of Bishop Eustace TRI",
-      "result": null,
-      "score_shawnee": null,
-      "score_opp": null,
-      "score_display": null,
+      "result": "W",
+      "score_shawnee": 70,
+      "score_opp": 6,
+      "score_display": "70-6",
       "dual_id": "13592002132",
       "opponent_slug": "winslow",
       "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
@@ -1114,18 +939,20 @@
       "home_away": "event",
       "level": "Varsity",
       "event_kind": "Y",
-      "status": "scheduled",
-      "completed": false,
+      "status": "final",
+      "completed": true,
       "filter_opponent": "Bishop Eustace Prep",
+      "expandable": true,
+      "tournament_key": "10979561132",
       "opponent": "Bishop Eustace Prep",
       "parent_event_id": "10979561132",
       "multi_meet": true,
       "split": true,
       "split_note": "Part of Bishop Eustace TRI",
-      "result": null,
-      "score_shawnee": null,
-      "score_opp": null,
-      "score_display": null,
+      "result": "W",
+      "score_shawnee": 82,
+      "score_opp": 0,
+      "score_display": "82-0",
       "dual_id": "13592004132",
       "opponent_slug": "bishop-eustace",
       "opponent_logo": "https://d2uxtb165k2tu5.cloudfront.net/attachments/a3fc2d26-7204-46c4-801a-8af34195d7bd/bishopeustaceprepatory-nj-small.png",
@@ -1677,11 +1504,55 @@
     }
   ],
   "dual_scores": {
-    "record": "0-0",
-    "wins": 0,
+    "record": "2-0",
+    "wins": 2,
     "losses": 0,
     "ties": 0,
-    "duals": []
+    "conference_record": "0-0",
+    "home_record": "0-0",
+    "away_record": "2-0",
+    "duals": [
+      {
+        "opponent": "Winslow",
+        "shawnee": 70,
+        "opp": 6,
+        "result": "W",
+        "date_iso": "2026-12-12",
+        "event_id": "10979561132",
+        "split": true,
+        "conference": false,
+        "home_away": "away",
+        "opponent_logo_local": "assets/logos/winslow.png",
+        "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
+        "opponent_slug": "winslow",
+        "score_display": "70-6",
+        "source": "bout_derived",
+        "validation": null,
+        "location": "Bishop Eustace Prep",
+        "location_display": "Away · Bishop Eustace Prep",
+        "cumulative_record": "1-0"
+      },
+      {
+        "opponent": "Bishop Eustace Prep",
+        "shawnee": 82,
+        "opp": 0,
+        "result": "W",
+        "date_iso": "2026-12-12",
+        "event_id": "10979561132",
+        "split": true,
+        "conference": false,
+        "home_away": "away",
+        "opponent_logo_local": "assets/logos/bishop-eustace.png",
+        "opponent_logo": "https://d2uxtb165k2tu5.cloudfront.net/attachments/a3fc2d26-7204-46c4-801a-8af34195d7bd/bishopeustaceprepatory-nj-small.png",
+        "opponent_slug": "bishop-eustace",
+        "score_display": "82-0",
+        "source": "bout_derived",
+        "validation": null,
+        "location": "Bishop Eustace Prep",
+        "location_display": "Away · Bishop Eustace Prep",
+        "cumulative_record": "2-0"
+      }
+    ]
   },
   "stats": [
     {
@@ -1721,34 +1592,10 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527151132",
-      "name": "Veliz-Velasquez Carlos",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527145132",
       "name": "Logan Cino",
       "weight": null,
       "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527144132",
-      "name": "Romeo Cline",
-      "weight": null,
-      "grade": "Jr.",
       "wins": 0,
       "losses": 0,
       "pins": null,
@@ -1769,32 +1616,8 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527114132",
-      "name": "Jadiel Esquivel",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527141132",
       "name": "Gabriel Evans",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527142132",
-      "name": "Ranger Fest",
       "weight": null,
       "grade": "Jr.",
       "wins": 0,
@@ -1913,44 +1736,8 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527133132",
-      "name": "Domenico Incollingo",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527134132",
       "name": "Brayden Inman",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527152132",
-      "name": "Walter Johnson",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527154132",
-      "name": "Brandon Kelly",
       "weight": null,
       "grade": "So.",
       "wins": 0,
@@ -1973,34 +1760,10 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527135132",
-      "name": "Giovanni Lopez",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527150132",
       "name": "William Mays",
       "weight": null,
       "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527147132",
-      "name": "Kellan McDonough",
-      "weight": null,
-      "grade": "So.",
       "wins": 0,
       "losses": 0,
       "pins": null,
@@ -2093,30 +1856,6 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527112132",
-      "name": "Rhys Pritchard",
-      "weight": null,
-      "grade": "Sr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527148132",
-      "name": "Charles Pulaski",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527143132",
       "name": "Brodie Regan",
       "weight": null,
@@ -2141,18 +1880,6 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527138132",
-      "name": "Logan Reice",
-      "weight": null,
-      "grade": "So.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527116132",
       "name": "Jacobs Rodriguez",
       "weight": null,
@@ -2169,30 +1896,6 @@
       "name": "Leeland Rogers",
       "weight": null,
       "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527122132",
-      "name": "Eli Sauler",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
-      "wrestler_id": "41527139132",
-      "name": "Arjun Shah",
-      "weight": null,
-      "grade": "So.",
       "wins": 0,
       "losses": 0,
       "pins": null,
@@ -2249,18 +1952,6 @@
       "decisions": null
     },
     {
-      "wrestler_id": "41527128132",
-      "name": "Cooper Stauss",
-      "weight": null,
-      "grade": "Jr.",
-      "wins": 0,
-      "losses": 0,
-      "pins": null,
-      "tech_falls": null,
-      "major_decisions": null,
-      "decisions": null
-    },
-    {
       "wrestler_id": "41527140132",
       "name": "Luke Velasco",
       "weight": null,
@@ -2287,10 +1978,474 @@
   ],
   "standings": {
     "season": "2026-2027",
-    "note": "Preseason \u2014 standings not yet available.",
-    "teams": []
+    "note": "Olympic Conference standings not yet available.",
+    "teams": [],
+    "shawnee_dual_record": "2-0",
+    "conference_record": "0-0"
   },
-  "tournament_results": {},
+  "tournament_results": {
+    "10979561132": {
+      "event_id": "10979561132",
+      "event_name": "Bishop Eustace TRI",
+      "date_iso": "2026-12-12",
+      "source_file": "dual bout grids",
+      "opponents": [
+        "Winslow",
+        "Bishop Eustace Prep"
+      ],
+      "dual_scores": {
+        "Winslow": {
+          "opponent": "Winslow",
+          "shawnee": 70,
+          "opp": 6,
+          "result": "W",
+          "score_display": "70-6"
+        },
+        "Bishop Eustace Prep": {
+          "opponent": "Bishop Eustace Prep",
+          "shawnee": 82,
+          "opp": 0,
+          "result": "W",
+          "score_display": "82-0"
+        }
+      },
+      "wrestlers": [
+        {
+          "wrestler": "Nathan Worhach",
+          "weight": "106",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "106",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Winslow",
+              "score": "Forfeit"
+            },
+            {
+              "weight": "106",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Owen Cutler",
+          "weight": "113",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "113",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 65,
+              "opponent_wrestler": "Dylan Adams",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:05"
+            },
+            {
+              "weight": "113",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Anthony Blahut",
+          "weight": "120",
+          "record": "1-0",
+          "wins": 1,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "120",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 102,
+              "opponent_wrestler": "Donato Palmisano",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 1:42"
+            }
+          ]
+        },
+        {
+          "wrestler": "Joseph Simak",
+          "weight": "120",
+          "record": "1-0",
+          "wins": 1,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "120",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Winslow",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Nathan Hunnewell",
+          "weight": "126",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "126",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 195,
+              "opponent_wrestler": "Christopher Steed",
+              "opponent_team": "Winslow",
+              "score": "Fall 3:15"
+            },
+            {
+              "weight": "126",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 48,
+              "opponent_wrestler": "Cole Short",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 0:48"
+            }
+          ]
+        },
+        {
+          "wrestler": "Michael Hart",
+          "weight": "132",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "132",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 112,
+              "opponent_wrestler": "Alverse Cannon",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:52"
+            },
+            {
+              "weight": "132",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 112,
+              "opponent_wrestler": "Efrain Torres",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 1:52"
+            }
+          ]
+        },
+        {
+          "wrestler": "Leeland Rogers",
+          "weight": "138",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "138",
+              "round": null,
+              "result": "W",
+              "win_type": "Decision",
+              "fall_seconds": null,
+              "opponent_wrestler": "Noah Young",
+              "opponent_team": "Winslow",
+              "score": "4-0"
+            },
+            {
+              "weight": "138",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Ryan Hoerst",
+          "weight": "144",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "144",
+              "round": null,
+              "result": "W",
+              "win_type": "Decision",
+              "fall_seconds": null,
+              "opponent_wrestler": "Nathan Smalls",
+              "opponent_team": "Winslow",
+              "score": "8-3"
+            },
+            {
+              "weight": "144",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Oleksandr `Sasha` Yurovskyi",
+          "weight": "150",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "150",
+              "round": null,
+              "result": "W",
+              "win_type": "Maj. Dec.",
+              "fall_seconds": null,
+              "opponent_wrestler": "Elijah Parham",
+              "opponent_team": "Winslow",
+              "score": "13-1"
+            },
+            {
+              "weight": "150",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Brayden Inman",
+          "weight": "157",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "157",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 70,
+              "opponent_wrestler": "Chase Hamilton",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:10"
+            },
+            {
+              "weight": "157",
+              "round": null,
+              "result": "W",
+              "win_type": "Tech. Fall",
+              "fall_seconds": 344,
+              "opponent_wrestler": "Braedon DeAngelis",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "TF 16-1 5:44"
+            }
+          ]
+        },
+        {
+          "wrestler": "Max Spitznas",
+          "weight": "165",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "165",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 42,
+              "opponent_wrestler": "Jeremiah Ford",
+              "opponent_team": "Winslow",
+              "score": "Fall 0:42"
+            },
+            {
+              "weight": "165",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 24,
+              "opponent_wrestler": "Pete Pelullo Jr.",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 0:24"
+            }
+          ]
+        },
+        {
+          "wrestler": "Trevor Sieben",
+          "weight": "175",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "175",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 96,
+              "opponent_wrestler": "Samere Tokley",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:36"
+            },
+            {
+              "weight": "175",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 181,
+              "opponent_wrestler": "Kaden Hirsh",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 3:01"
+            }
+          ]
+        },
+        {
+          "wrestler": "Robert Lane",
+          "weight": "190",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "190",
+              "round": null,
+              "result": "W",
+              "win_type": "Tech. Fall",
+              "fall_seconds": 335,
+              "opponent_wrestler": "Vincenzo Balsamo",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "TF 19-4 5:35"
+            },
+            {
+              "weight": "190",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Winslow",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "William (Liam) McSorley",
+          "weight": "215",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "215",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 41,
+              "opponent_wrestler": "London Brown",
+              "opponent_team": "Winslow",
+              "score": "Fall 0:41"
+            },
+            {
+              "weight": "215",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 28,
+              "opponent_wrestler": "Jude Mecoli",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 0:28"
+            }
+          ]
+        },
+        {
+          "wrestler": "Collin McHugh",
+          "weight": "285",
+          "record": "1-1",
+          "wins": 1,
+          "losses": 1,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "285",
+              "round": null,
+              "result": "L",
+              "win_type": "Fall",
+              "fall_seconds": 336,
+              "opponent_wrestler": "Izuchukwu Ugwuzor",
+              "opponent_team": "Winslow",
+              "score": "Fall 5:36"
+            },
+            {
+              "weight": "285",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        }
+      ],
+      "shawnee_bout_count": 28,
+      "status": "final",
+      "completed": true
+    }
+  },
   "enrichment": {
     "kickoff": true
   }

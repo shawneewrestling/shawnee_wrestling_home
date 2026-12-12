@@ -2,12 +2,12 @@
   "season": "2026-2027",
   "season_short": "2026-27",
   "title": "2026-2027 Season",
-  "status": "preseason",
-  "season_status": "preseason",
-  "generated_at": "2026-11-01T13:20:08-05:00",
+  "status": "in_season",
+  "season_status": "in_season",
+  "generated_at": "2026-12-12T14:20:11-05:00",
   "source": "Trackwrestling getTeamSchedule",
-  "dual_record": "0-0",
-  "conference_record": null,
+  "dual_record": "2-0",
+  "conference_record": "0-0",
   "schedule": [
     {
       "event_id": "10979561132",
@@ -20,18 +20,20 @@
       "home_away": "event",
       "level": "Varsity",
       "event_kind": "Y",
-      "status": "scheduled",
-      "completed": false,
+      "status": "final",
+      "completed": true,
       "filter_opponent": "Winslow",
+      "expandable": true,
+      "tournament_key": "10979561132",
       "opponent": "Winslow",
       "parent_event_id": "10979561132",
       "multi_meet": true,
       "split": true,
       "split_note": "Part of Bishop Eustace TRI",
-      "result": null,
-      "score_shawnee": null,
-      "score_opp": null,
-      "score_display": null,
+      "result": "W",
+      "score_shawnee": 70,
+      "score_opp": 6,
+      "score_display": "70-6",
       "dual_id": "13592002132",
       "opponent_slug": "winslow",
       "opponent_logo": "https://nj.vsand-static.com/Logos/4927.png",
@@ -49,18 +51,20 @@
       "home_away": "event",
       "level": "Varsity",
       "event_kind": "Y",
-      "status": "scheduled",
-      "completed": false,
+      "status": "final",
+      "completed": true,
       "filter_opponent": "Bishop Eustace Prep",
+      "expandable": true,
+      "tournament_key": "10979561132",
       "opponent": "Bishop Eustace Prep",
       "parent_event_id": "10979561132",
       "multi_meet": true,
       "split": true,
       "split_note": "Part of Bishop Eustace TRI",
-      "result": null,
-      "score_shawnee": null,
-      "score_opp": null,
-      "score_display": null,
+      "result": "W",
+      "score_shawnee": 82,
+      "score_opp": 0,
+      "score_display": "82-0",
       "dual_id": "13592004132",
       "opponent_slug": "bishop-eustace",
       "opponent_logo": "https://d2uxtb165k2tu5.cloudfront.net/attachments/a3fc2d26-7204-46c4-801a-8af34195d7bd/bishopeustaceprepatory-nj-small.png",
@@ -611,5 +615,469 @@
       "logo_source": "initials-badge"
     }
   ],
-  "tournament_results": {}
+  "tournament_results": {
+    "10979561132": {
+      "event_id": "10979561132",
+      "event_name": "Bishop Eustace TRI",
+      "date_iso": "2026-12-12",
+      "source_file": "dual bout grids",
+      "opponents": [
+        "Winslow",
+        "Bishop Eustace Prep"
+      ],
+      "dual_scores": {
+        "Winslow": {
+          "opponent": "Winslow",
+          "shawnee": 70,
+          "opp": 6,
+          "result": "W",
+          "score_display": "70-6"
+        },
+        "Bishop Eustace Prep": {
+          "opponent": "Bishop Eustace Prep",
+          "shawnee": 82,
+          "opp": 0,
+          "result": "W",
+          "score_display": "82-0"
+        }
+      },
+      "wrestlers": [
+        {
+          "wrestler": "Nathan Worhach",
+          "weight": "106",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "106",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Winslow",
+              "score": "Forfeit"
+            },
+            {
+              "weight": "106",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Owen Cutler",
+          "weight": "113",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "113",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 65,
+              "opponent_wrestler": "Dylan Adams",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:05"
+            },
+            {
+              "weight": "113",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Anthony Blahut",
+          "weight": "120",
+          "record": "1-0",
+          "wins": 1,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "120",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 102,
+              "opponent_wrestler": "Donato Palmisano",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 1:42"
+            }
+          ]
+        },
+        {
+          "wrestler": "Joseph Simak",
+          "weight": "120",
+          "record": "1-0",
+          "wins": 1,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "120",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Winslow",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Nathan Hunnewell",
+          "weight": "126",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "126",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 195,
+              "opponent_wrestler": "Christopher Steed",
+              "opponent_team": "Winslow",
+              "score": "Fall 3:15"
+            },
+            {
+              "weight": "126",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 48,
+              "opponent_wrestler": "Cole Short",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 0:48"
+            }
+          ]
+        },
+        {
+          "wrestler": "Michael Hart",
+          "weight": "132",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "132",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 112,
+              "opponent_wrestler": "Alverse Cannon",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:52"
+            },
+            {
+              "weight": "132",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 112,
+              "opponent_wrestler": "Efrain Torres",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 1:52"
+            }
+          ]
+        },
+        {
+          "wrestler": "Leeland Rogers",
+          "weight": "138",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "138",
+              "round": null,
+              "result": "W",
+              "win_type": "Decision",
+              "fall_seconds": null,
+              "opponent_wrestler": "Noah Young",
+              "opponent_team": "Winslow",
+              "score": "4-0"
+            },
+            {
+              "weight": "138",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Ryan Hoerst",
+          "weight": "144",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "144",
+              "round": null,
+              "result": "W",
+              "win_type": "Decision",
+              "fall_seconds": null,
+              "opponent_wrestler": "Nathan Smalls",
+              "opponent_team": "Winslow",
+              "score": "8-3"
+            },
+            {
+              "weight": "144",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Oleksandr `Sasha` Yurovskyi",
+          "weight": "150",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "150",
+              "round": null,
+              "result": "W",
+              "win_type": "Maj. Dec.",
+              "fall_seconds": null,
+              "opponent_wrestler": "Elijah Parham",
+              "opponent_team": "Winslow",
+              "score": "13-1"
+            },
+            {
+              "weight": "150",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "Brayden Inman",
+          "weight": "157",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "157",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 70,
+              "opponent_wrestler": "Chase Hamilton",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:10"
+            },
+            {
+              "weight": "157",
+              "round": null,
+              "result": "W",
+              "win_type": "Tech. Fall",
+              "fall_seconds": 344,
+              "opponent_wrestler": "Braedon DeAngelis",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "TF 16-1 5:44"
+            }
+          ]
+        },
+        {
+          "wrestler": "Max Spitznas",
+          "weight": "165",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "165",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 42,
+              "opponent_wrestler": "Jeremiah Ford",
+              "opponent_team": "Winslow",
+              "score": "Fall 0:42"
+            },
+            {
+              "weight": "165",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 24,
+              "opponent_wrestler": "Pete Pelullo Jr.",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 0:24"
+            }
+          ]
+        },
+        {
+          "wrestler": "Trevor Sieben",
+          "weight": "175",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "175",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 96,
+              "opponent_wrestler": "Samere Tokley",
+              "opponent_team": "Winslow",
+              "score": "Fall 1:36"
+            },
+            {
+              "weight": "175",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 181,
+              "opponent_wrestler": "Kaden Hirsh",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 3:01"
+            }
+          ]
+        },
+        {
+          "wrestler": "Robert Lane",
+          "weight": "190",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "190",
+              "round": null,
+              "result": "W",
+              "win_type": "Tech. Fall",
+              "fall_seconds": 335,
+              "opponent_wrestler": "Vincenzo Balsamo",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "TF 19-4 5:35"
+            },
+            {
+              "weight": "190",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Winslow",
+              "score": "Forfeit"
+            }
+          ]
+        },
+        {
+          "wrestler": "William (Liam) McSorley",
+          "weight": "215",
+          "record": "2-0",
+          "wins": 2,
+          "losses": 0,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "215",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 41,
+              "opponent_wrestler": "London Brown",
+              "opponent_team": "Winslow",
+              "score": "Fall 0:41"
+            },
+            {
+              "weight": "215",
+              "round": null,
+              "result": "W",
+              "win_type": "Fall",
+              "fall_seconds": 28,
+              "opponent_wrestler": "Jude Mecoli",
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Fall 0:28"
+            }
+          ]
+        },
+        {
+          "wrestler": "Collin McHugh",
+          "weight": "285",
+          "record": "1-1",
+          "wins": 1,
+          "losses": 1,
+          "placement": null,
+          "bouts": [
+            {
+              "weight": "285",
+              "round": null,
+              "result": "L",
+              "win_type": "Fall",
+              "fall_seconds": 336,
+              "opponent_wrestler": "Izuchukwu Ugwuzor",
+              "opponent_team": "Winslow",
+              "score": "Fall 5:36"
+            },
+            {
+              "weight": "285",
+              "round": null,
+              "result": "W",
+              "win_type": "Forfeit",
+              "fall_seconds": null,
+              "opponent_wrestler": null,
+              "opponent_team": "Bishop Eustace Prep",
+              "score": "Forfeit"
+            }
+          ]
+        }
+      ],
+      "shawnee_bout_count": 28,
+      "status": "final",
+      "completed": true
+    }
+  },
+  "home_record": "0-0",
+  "away_record": "2-0"
 }
