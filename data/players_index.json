@@ -1,9 +1,9 @@
 {
   "schema_version": 2,
   "season": "2026-2027",
-  "updated_at": "2026-11-20T19:43:24-05:00",
-  "count": 182,
-  "current_count": 51,
+  "updated_at": "2026-12-12T11:04:41-05:00",
+  "count": 200,
+  "current_count": 69,
   "alumni_count": 131,
   "wrestlers": [
     {
@@ -32,9 +32,11 @@
       "wrestler_id": "41527126132",
       "name": "Landon Caffery",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "157"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -46,15 +48,17 @@
       "career_losses": 3,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "landon caffery landon caffery jr."
+      "search_text": "landon caffery landon caffery jr. 157 157"
     },
     {
       "wrestler_id": "41527127132",
       "name": "Jack Caldwell",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "157"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -66,7 +70,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "jack caldwell jack caldwell jr."
+      "search_text": "jack caldwell jack caldwell jr. 157 157"
     },
     {
       "wrestler_id": "41527151132",
@@ -92,9 +96,11 @@
       "wrestler_id": "41527145132",
       "name": "Logan Cino",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "215"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -106,7 +112,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "logan cino logan cino so."
+      "search_text": "logan cino logan cino so. 215 215"
     },
     {
       "wrestler_id": "41527144132",
@@ -132,9 +138,11 @@
       "wrestler_id": "41527146132",
       "name": "Logan Curiale",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "138",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "138"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -146,7 +154,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "logan curiale logan curiale so."
+      "search_text": "logan curiale logan curiale so. 138 138"
     },
     {
       "wrestler_id": "41527114132",
@@ -172,9 +180,11 @@
       "wrestler_id": "41527141132",
       "name": "Gabriel Evans",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "assigned_weight": "157",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "157"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -186,7 +196,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "gabriel evans gabriel evans jr. 157"
+      "search_text": "gabriel evans gabriel evans jr. 157 157 157"
     },
     {
       "wrestler_id": "41527142132",
@@ -212,9 +222,11 @@
       "wrestler_id": "41527129132",
       "name": "Daniel Fitzpatrick",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "113",
       "assigned_weight": "106",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "113"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -226,15 +238,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "daniel fitzpatrick daniel fitzpatrick so. 106"
+      "search_text": "daniel fitzpatrick daniel fitzpatrick so. 113 106 113"
     },
     {
       "wrestler_id": "41527130132",
       "name": "Jack Gleeson",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "285",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "285"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -246,15 +260,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "jack gleeson jack gleeson so."
+      "search_text": "jack gleeson jack gleeson so. 285 285"
     },
     {
       "wrestler_id": "41527131132",
       "name": "Gino Gonzalez",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "126",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "126"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -266,15 +282,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "gino gonzalez gino gonzalez so."
+      "search_text": "gino gonzalez gino gonzalez so. 126 126"
     },
     {
       "wrestler_id": "41527125132",
       "name": "Matt Hart",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "113",
       "assigned_weight": "113",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "113"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -286,15 +304,17 @@
       "career_losses": 22,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "matt hart matt hart jr. 113"
+      "search_text": "matt hart matt hart jr. 113 113 113"
     },
     {
       "wrestler_id": "41527105132",
       "name": "Michael Hart",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "132",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "132"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -306,15 +326,17 @@
       "career_losses": 5,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "michael hart michael hart sr."
+      "search_text": "michael hart michael hart sr. 132 132"
     },
     {
       "wrestler_id": "41527123132",
       "name": "Ashton Hayden",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "165",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "165"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -326,15 +348,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "ashton hayden ashton hayden sr."
+      "search_text": "ashton hayden ashton hayden sr. 165 165"
     },
     {
       "wrestler_id": "41527110132",
       "name": "Ryan Hoerst",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "144",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "144"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/ryan-hoerst.jpg",
@@ -346,15 +370,17 @@
       "career_losses": 40,
       "seasons_on_record": 3,
       "status": "current",
-      "search_text": "ryan hoerst ryan hoerst sr."
+      "search_text": "ryan hoerst ryan hoerst sr. 144 144"
     },
     {
       "wrestler_id": "41527132132",
       "name": "Cole Hoguet",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "138",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "138"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -366,15 +392,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "cole hoguet cole hoguet so."
+      "search_text": "cole hoguet cole hoguet so. 138 138"
     },
     {
       "wrestler_id": "41527111132",
       "name": "Nathan Hunnewell",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "132",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "132"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -386,7 +414,7 @@
       "career_losses": 15,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "nathan hunnewell nathan hunnewell sr."
+      "search_text": "nathan hunnewell nathan hunnewell sr. 132 132"
     },
     {
       "wrestler_id": "41527133132",
@@ -412,9 +440,11 @@
       "wrestler_id": "41527134132",
       "name": "Brayden Inman",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "150",
       "assigned_weight": "132",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "150"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -426,7 +456,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "brayden inman brayden inman so. 132"
+      "search_text": "brayden inman brayden inman so. 150 132 150"
     },
     {
       "wrestler_id": "41527152132",
@@ -472,9 +502,11 @@
       "wrestler_id": "41527106132",
       "name": "Robert Lane",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "215"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -486,7 +518,7 @@
       "career_losses": 16,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "robert lane robert lane sr."
+      "search_text": "robert lane robert lane sr. 215 215"
     },
     {
       "wrestler_id": "41527135132",
@@ -512,9 +544,11 @@
       "wrestler_id": "41527150132",
       "name": "William Mays",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "157"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -526,7 +560,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "william mays william mays jr."
+      "search_text": "william mays william mays jr. 157 157"
     },
     {
       "wrestler_id": "41527147132",
@@ -552,9 +586,11 @@
       "wrestler_id": "41527124132",
       "name": "Collin McHugh",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "285",
       "assigned_weight": "285",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "285"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/collin-mchugh.jpg",
@@ -566,15 +602,17 @@
       "career_losses": 34,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "collin mchugh collin mchugh sr. 285"
+      "search_text": "collin mchugh collin mchugh sr. 285 285 285"
     },
     {
       "wrestler_id": "41527107132",
       "name": "William (Liam) McSorley",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "assigned_weight": "215",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "215"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/william-liam-mcsorley.jpg",
@@ -586,15 +624,17 @@
       "career_losses": 28,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "william (liam) mcsorley william (liam) mcsorley sr. 215"
+      "search_text": "william (liam) mcsorley william (liam) mcsorley sr. 215 215 215"
     },
     {
       "wrestler_id": "41527136132",
       "name": "Noah Meisner",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "132",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "132"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -606,15 +646,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "noah meisner noah meisner so."
+      "search_text": "noah meisner noah meisner so. 132 132"
     },
     {
       "wrestler_id": "41527117132",
       "name": "Rowan Nix",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "215"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -626,15 +668,17 @@
       "career_losses": 15,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "rowan nix rowan nix jr."
+      "search_text": "rowan nix rowan nix jr. 215 215"
     },
     {
       "wrestler_id": "41527115132",
       "name": "Andrik Orenyo",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "215"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -646,15 +690,17 @@
       "career_losses": 2,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "andrik orenyo andrik orenyo jr."
+      "search_text": "andrik orenyo andrik orenyo jr. 215 215"
     },
     {
       "wrestler_id": "41527137132",
       "name": "Benjamin Pollock",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "120",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "120"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -666,15 +712,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "benjamin pollock benjamin pollock so."
+      "search_text": "benjamin pollock benjamin pollock so. 120 120"
     },
     {
       "wrestler_id": "41527149132",
       "name": "Jack Potter",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "157"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -686,7 +734,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "jack potter jack potter sr."
+      "search_text": "jack potter jack potter sr. 157 157"
     },
     {
       "wrestler_id": "41527112132",
@@ -732,9 +780,11 @@
       "wrestler_id": "41527143132",
       "name": "Brodie Regan",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "190",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "190"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -746,15 +796,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "brodie regan brodie regan jr."
+      "search_text": "brodie regan brodie regan jr. 190 190"
     },
     {
       "wrestler_id": "41527118132",
       "name": "Brian Reice",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "150",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "150"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -766,7 +818,7 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "brian reice brian reice jr."
+      "search_text": "brian reice brian reice jr. 150 150"
     },
     {
       "wrestler_id": "41527138132",
@@ -792,9 +844,11 @@
       "wrestler_id": "41527116132",
       "name": "Jacobs Rodriguez",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "assigned_weight": "190",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "215"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -806,15 +860,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "jacobs rodriguez jacobs rodriguez jr. 190"
+      "search_text": "jacobs rodriguez jacobs rodriguez jr. 215 190 215"
     },
     {
       "wrestler_id": "41527121132",
       "name": "Leeland Rogers",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "144",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "144"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/leeland-rogers.jpg",
@@ -826,7 +882,7 @@
       "career_losses": 20,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "leeland rogers leeland rogers jr."
+      "search_text": "leeland rogers leeland rogers jr. 144 144"
     },
     {
       "wrestler_id": "41527122132",
@@ -872,9 +928,11 @@
       "wrestler_id": "41527108132",
       "name": "Trevor Sieben",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "165",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "165"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/trevor-sieben.jpg",
@@ -886,15 +944,17 @@
       "career_losses": 48,
       "seasons_on_record": 3,
       "status": "current",
-      "search_text": "trevor sieben trevor sieben sr."
+      "search_text": "trevor sieben trevor sieben sr. 165 165"
     },
     {
       "wrestler_id": "41527120132",
       "name": "Owen Siena",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "144",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "144"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -906,15 +966,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "owen siena owen siena jr."
+      "search_text": "owen siena owen siena jr. 144 144"
     },
     {
       "wrestler_id": "41527153132",
       "name": "Logan Sloan",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "113",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "113"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -926,15 +988,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "logan sloan logan sloan so."
+      "search_text": "logan sloan logan sloan so. 113 113"
     },
     {
       "wrestler_id": "41527109132",
       "name": "Max Spitznas",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "165",
       "assigned_weight": "165",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "165"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/max-spitznas.jpg",
@@ -946,7 +1010,7 @@
       "career_losses": 44,
       "seasons_on_record": 3,
       "status": "current",
-      "search_text": "max spitznas max spitznas sr. 165"
+      "search_text": "max spitznas max spitznas sr. 165 165 165"
     },
     {
       "wrestler_id": "41527128132",
@@ -972,9 +1036,11 @@
       "wrestler_id": "41527140132",
       "name": "Luke Velasco",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "138",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "138"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -986,15 +1052,17 @@
       "career_losses": null,
       "seasons_on_record": 1,
       "status": "current",
-      "search_text": "luke velasco luke velasco so."
+      "search_text": "luke velasco luke velasco so. 138 138"
     },
     {
       "wrestler_id": "41527119132",
       "name": "Oleksandr `Sasha` Yurovskyi",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "assigned_weight": "144",
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "157"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": "assets/img/roster/oleksandr-sasha-yurovskyi.jpg",
@@ -1006,15 +1074,17 @@
       "career_losses": 29,
       "seasons_on_record": 2,
       "status": "current",
-      "search_text": "oleksandr `sasha` yurovskyi oleksandr `sasha` yurovskyi jr. 144"
+      "search_text": "oleksandr `sasha` yurovskyi oleksandr `sasha` yurovskyi jr. 157 144 157"
     },
     {
       "wrestler_id": "44362641132",
       "name": "Owen Cutler",
       "grade": "Fr.",
-      "roster_weight": null,
+      "roster_weight": "120",
       "assigned_weight": null,
-      "weights_wrestled": [],
+      "weights_wrestled": [
+        "120"
+      ],
       "wins": 0,
       "losses": 0,
       "photo": null,
@@ -1026,7 +1096,403 @@
       "career_losses": null,
       "seasons_on_record": 0,
       "status": "current",
-      "search_text": "owen cutler owen cutler fr."
+      "search_text": "owen cutler owen cutler fr. 120 120"
+    },
+    {
+      "wrestler_id": "44446038132",
+      "name": "Zachary Albert",
+      "grade": "So.",
+      "roster_weight": "150",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "150"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/zachary-albert-038132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "zachary albert zachary albert so. 150 150"
+    },
+    {
+      "wrestler_id": "44446184132",
+      "name": "Ashton Dean",
+      "grade": "Jr.",
+      "roster_weight": "165",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "165"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/ashton-dean-184132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "ashton dean ashton dean jr. 165 165"
+    },
+    {
+      "wrestler_id": "44445839132",
+      "name": "Massimo DeCristofaro",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "138"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/massimo-decristofaro-839132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "massimo decristofaro massimo decristofaro fr. 138 138"
+    },
+    {
+      "wrestler_id": "44446069132",
+      "name": "Jacob Dodd",
+      "grade": "So.",
+      "roster_weight": "150",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "150"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/jacob-dodd-069132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "jacob dodd jacob dodd so. 150 150"
+    },
+    {
+      "wrestler_id": "44446049132",
+      "name": "Kristopher D`Erasmo",
+      "grade": "So.",
+      "roster_weight": "138",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "138"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/kristopher-d-erasmo-049132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "kristopher d`erasmo kristopher d`erasmo so. 138 138"
+    },
+    {
+      "wrestler_id": "44446209132",
+      "name": "Landon Ericsen",
+      "grade": "Jr.",
+      "roster_weight": "175",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "175"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/landon-ericsen-209132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "landon ericsen landon ericsen jr. 175 175"
+    },
+    {
+      "wrestler_id": "44445825132",
+      "name": "Nathan Goulburn",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "138"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/nathan-goulburn-825132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "nathan goulburn nathan goulburn fr. 138 138"
+    },
+    {
+      "wrestler_id": "44445853132",
+      "name": "Gino Gualtieri",
+      "grade": "Fr.",
+      "roster_weight": "132",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "132"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/gino-gualtieri-853132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "gino gualtieri gino gualtieri fr. 132 132"
+    },
+    {
+      "wrestler_id": "44628998132",
+      "name": "Leonardo Jedwabny",
+      "grade": "So.",
+      "roster_weight": "106",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "106"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/leonardo-jedwabny-998132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "leonardo jedwabny leonardo jedwabny so. 106 106"
+    },
+    {
+      "wrestler_id": "44445872132",
+      "name": "Lance Lane",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "190"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/lance-lane-872132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "lance lane lance lane fr. 190 190"
+    },
+    {
+      "wrestler_id": "44445912132",
+      "name": "Jackson Loev",
+      "grade": "Fr.",
+      "roster_weight": "165",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "165"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/jackson-loev-912132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "jackson loev jackson loev fr. 165 165"
+    },
+    {
+      "wrestler_id": "44445954132",
+      "name": "Kyle Masci",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "190"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/kyle-masci-954132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "kyle masci kyle masci fr. 190 190"
+    },
+    {
+      "wrestler_id": "44446121132",
+      "name": "David May",
+      "grade": "So.",
+      "roster_weight": "138",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "138"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/david-may-121132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "david may david may so. 138 138"
+    },
+    {
+      "wrestler_id": "44445963132",
+      "name": "Jackson Neithamer",
+      "grade": "Fr.",
+      "roster_weight": "113",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "113"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/jackson-neithamer-963132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "jackson neithamer jackson neithamer fr. 113 113"
+    },
+    {
+      "wrestler_id": "44445968132",
+      "name": "Kellen O`Reilly",
+      "grade": "Fr.",
+      "roster_weight": "165",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "165"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/kellen-o-reilly-968132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "kellen o`reilly kellen o`reilly fr. 165 165"
+    },
+    {
+      "wrestler_id": "44446166132",
+      "name": "Grayson Penque",
+      "grade": "So.",
+      "roster_weight": "113",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "113"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/grayson-penque-166132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "grayson penque grayson penque so. 113 113"
+    },
+    {
+      "wrestler_id": "44446007132",
+      "name": "Joseph Simak",
+      "grade": "Fr.",
+      "roster_weight": "126",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "126"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/joseph-simak-007132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "joseph simak joseph simak fr. 126 126"
+    },
+    {
+      "wrestler_id": "44446022132",
+      "name": "Nathan Worhach",
+      "grade": "Fr.",
+      "roster_weight": "106",
+      "assigned_weight": null,
+      "weights_wrestled": [
+        "106"
+      ],
+      "wins": 0,
+      "losses": 0,
+      "photo": null,
+      "player_page": "players/nathan-worhach-022132.html",
+      "prestige_points": 0,
+      "has_prestige": false,
+      "show_career": false,
+      "career_wins": null,
+      "career_losses": null,
+      "seasons_on_record": 0,
+      "status": "current",
+      "search_text": "nathan worhach nathan worhach fr. 106 106"
     },
     {
       "wrestler_id": "35008197132",

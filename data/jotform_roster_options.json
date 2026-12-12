@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-11-20T19:43:42-05:00",
+  "updated_at": "2026-12-12T11:04:47-05:00",
   "weight_classes": [
     "106",
     "113",
@@ -19,6 +19,13 @@
   ],
   "options": [
     {
+      "wrestler_id": "44446038132",
+      "name": "Zachary Albert",
+      "grade": "So.",
+      "roster_weight": "150",
+      "label": "Zachary Albert (So.)"
+    },
+    {
       "wrestler_id": "41527113132",
       "name": "Anthony Blahut",
       "grade": "Jr.",
@@ -29,14 +36,14 @@
       "wrestler_id": "41527126132",
       "name": "Landon Caffery",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "label": "Landon Caffery (Jr.)"
     },
     {
       "wrestler_id": "41527127132",
       "name": "Jack Caldwell",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "label": "Jack Caldwell (Jr.)"
     },
     {
@@ -50,7 +57,7 @@
       "wrestler_id": "41527145132",
       "name": "Logan Cino",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "label": "Logan Cino (So.)"
     },
     {
@@ -64,15 +71,50 @@
       "wrestler_id": "41527146132",
       "name": "Logan Curiale",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "138",
       "label": "Logan Curiale (So.)"
     },
     {
       "wrestler_id": "44362641132",
       "name": "Owen Cutler",
       "grade": "Fr.",
-      "roster_weight": null,
+      "roster_weight": "120",
       "label": "Owen Cutler (Fr.)"
+    },
+    {
+      "wrestler_id": "44446049132",
+      "name": "Kristopher D`Erasmo",
+      "grade": "So.",
+      "roster_weight": "138",
+      "label": "Kristopher D`Erasmo (So.)"
+    },
+    {
+      "wrestler_id": "44445839132",
+      "name": "Massimo DeCristofaro",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "label": "Massimo DeCristofaro (Fr.)"
+    },
+    {
+      "wrestler_id": "44446184132",
+      "name": "Ashton Dean",
+      "grade": "Jr.",
+      "roster_weight": "165",
+      "label": "Ashton Dean (Jr.)"
+    },
+    {
+      "wrestler_id": "44446069132",
+      "name": "Jacob Dodd",
+      "grade": "So.",
+      "roster_weight": "150",
+      "label": "Jacob Dodd (So.)"
+    },
+    {
+      "wrestler_id": "44446209132",
+      "name": "Landon Ericsen",
+      "grade": "Jr.",
+      "roster_weight": "175",
+      "label": "Landon Ericsen (Jr.)"
     },
     {
       "wrestler_id": "41527114132",
@@ -85,7 +127,7 @@
       "wrestler_id": "41527141132",
       "name": "Gabriel Evans",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "label": "Gabriel Evans (Jr.)"
     },
     {
@@ -99,63 +141,77 @@
       "wrestler_id": "41527129132",
       "name": "Daniel Fitzpatrick",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "113",
       "label": "Daniel Fitzpatrick (So.)"
     },
     {
       "wrestler_id": "41527130132",
       "name": "Jack Gleeson",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "285",
       "label": "Jack Gleeson (So.)"
     },
     {
       "wrestler_id": "41527131132",
       "name": "Gino Gonzalez",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "126",
       "label": "Gino Gonzalez (So.)"
+    },
+    {
+      "wrestler_id": "44445825132",
+      "name": "Nathan Goulburn",
+      "grade": "Fr.",
+      "roster_weight": "138",
+      "label": "Nathan Goulburn (Fr.)"
+    },
+    {
+      "wrestler_id": "44445853132",
+      "name": "Gino Gualtieri",
+      "grade": "Fr.",
+      "roster_weight": "132",
+      "label": "Gino Gualtieri (Fr.)"
     },
     {
       "wrestler_id": "41527125132",
       "name": "Matt Hart",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "113",
       "label": "Matt Hart (Jr.)"
     },
     {
       "wrestler_id": "41527105132",
       "name": "Michael Hart",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "132",
       "label": "Michael Hart (Sr.)"
     },
     {
       "wrestler_id": "41527123132",
       "name": "Ashton Hayden",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "165",
       "label": "Ashton Hayden (Sr.)"
     },
     {
       "wrestler_id": "41527110132",
       "name": "Ryan Hoerst",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "144",
       "label": "Ryan Hoerst (Sr.)"
     },
     {
       "wrestler_id": "41527132132",
       "name": "Cole Hoguet",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "138",
       "label": "Cole Hoguet (So.)"
     },
     {
       "wrestler_id": "41527111132",
       "name": "Nathan Hunnewell",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "132",
       "label": "Nathan Hunnewell (Sr.)"
     },
     {
@@ -169,8 +225,15 @@
       "wrestler_id": "41527134132",
       "name": "Brayden Inman",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "150",
       "label": "Brayden Inman (So.)"
+    },
+    {
+      "wrestler_id": "44628998132",
+      "name": "Leonardo Jedwabny",
+      "grade": "So.",
+      "roster_weight": "106",
+      "label": "Leonardo Jedwabny (So.)"
     },
     {
       "wrestler_id": "41527152132",
@@ -187,11 +250,25 @@
       "label": "Brandon Kelly (So.)"
     },
     {
+      "wrestler_id": "44445872132",
+      "name": "Lance Lane",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "label": "Lance Lane (Fr.)"
+    },
+    {
       "wrestler_id": "41527106132",
       "name": "Robert Lane",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "label": "Robert Lane (Sr.)"
+    },
+    {
+      "wrestler_id": "44445912132",
+      "name": "Jackson Loev",
+      "grade": "Fr.",
+      "roster_weight": "165",
+      "label": "Jackson Loev (Fr.)"
     },
     {
       "wrestler_id": "41527135132",
@@ -201,10 +278,24 @@
       "label": "Giovanni Lopez (So.)"
     },
     {
+      "wrestler_id": "44445954132",
+      "name": "Kyle Masci",
+      "grade": "Fr.",
+      "roster_weight": "190",
+      "label": "Kyle Masci (Fr.)"
+    },
+    {
+      "wrestler_id": "44446121132",
+      "name": "David May",
+      "grade": "So.",
+      "roster_weight": "138",
+      "label": "David May (So.)"
+    },
+    {
       "wrestler_id": "41527150132",
       "name": "William Mays",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "label": "William Mays (Jr.)"
     },
     {
@@ -218,49 +309,70 @@
       "wrestler_id": "41527124132",
       "name": "Collin McHugh",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "285",
       "label": "Collin McHugh (Sr.)"
     },
     {
       "wrestler_id": "41527107132",
       "name": "William (Liam) McSorley",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "label": "William (Liam) McSorley (Sr.)"
     },
     {
       "wrestler_id": "41527136132",
       "name": "Noah Meisner",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "132",
       "label": "Noah Meisner (So.)"
+    },
+    {
+      "wrestler_id": "44445963132",
+      "name": "Jackson Neithamer",
+      "grade": "Fr.",
+      "roster_weight": "113",
+      "label": "Jackson Neithamer (Fr.)"
     },
     {
       "wrestler_id": "41527117132",
       "name": "Rowan Nix",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "label": "Rowan Nix (Jr.)"
+    },
+    {
+      "wrestler_id": "44445968132",
+      "name": "Kellen O`Reilly",
+      "grade": "Fr.",
+      "roster_weight": "165",
+      "label": "Kellen O`Reilly (Fr.)"
     },
     {
       "wrestler_id": "41527115132",
       "name": "Andrik Orenyo",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "label": "Andrik Orenyo (Jr.)"
+    },
+    {
+      "wrestler_id": "44446166132",
+      "name": "Grayson Penque",
+      "grade": "So.",
+      "roster_weight": "113",
+      "label": "Grayson Penque (So.)"
     },
     {
       "wrestler_id": "41527137132",
       "name": "Benjamin Pollock",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "120",
       "label": "Benjamin Pollock (So.)"
     },
     {
       "wrestler_id": "41527149132",
       "name": "Jack Potter",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "label": "Jack Potter (Sr.)"
     },
     {
@@ -281,14 +393,14 @@
       "wrestler_id": "41527143132",
       "name": "Brodie Regan",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "190",
       "label": "Brodie Regan (Jr.)"
     },
     {
       "wrestler_id": "41527118132",
       "name": "Brian Reice",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "150",
       "label": "Brian Reice (Jr.)"
     },
     {
@@ -302,14 +414,14 @@
       "wrestler_id": "41527116132",
       "name": "Jacobs Rodriguez",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "215",
       "label": "Jacobs Rodriguez (Jr.)"
     },
     {
       "wrestler_id": "41527121132",
       "name": "Leeland Rogers",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "144",
       "label": "Leeland Rogers (Jr.)"
     },
     {
@@ -330,28 +442,35 @@
       "wrestler_id": "41527108132",
       "name": "Trevor Sieben",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "165",
       "label": "Trevor Sieben (Sr.)"
     },
     {
       "wrestler_id": "41527120132",
       "name": "Owen Siena",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "144",
       "label": "Owen Siena (Jr.)"
+    },
+    {
+      "wrestler_id": "44446007132",
+      "name": "Joseph Simak",
+      "grade": "Fr.",
+      "roster_weight": "126",
+      "label": "Joseph Simak (Fr.)"
     },
     {
       "wrestler_id": "41527153132",
       "name": "Logan Sloan",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "113",
       "label": "Logan Sloan (So.)"
     },
     {
       "wrestler_id": "41527109132",
       "name": "Max Spitznas",
       "grade": "Sr.",
-      "roster_weight": null,
+      "roster_weight": "165",
       "label": "Max Spitznas (Sr.)"
     },
     {
@@ -365,14 +484,21 @@
       "wrestler_id": "41527140132",
       "name": "Luke Velasco",
       "grade": "So.",
-      "roster_weight": null,
+      "roster_weight": "138",
       "label": "Luke Velasco (So.)"
+    },
+    {
+      "wrestler_id": "44446022132",
+      "name": "Nathan Worhach",
+      "grade": "Fr.",
+      "roster_weight": "106",
+      "label": "Nathan Worhach (Fr.)"
     },
     {
       "wrestler_id": "41527119132",
       "name": "Oleksandr `Sasha` Yurovskyi",
       "grade": "Jr.",
-      "roster_weight": null,
+      "roster_weight": "157",
       "label": "Oleksandr `Sasha` Yurovskyi (Jr.)"
     }
   ],

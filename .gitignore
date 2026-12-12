@@ -12,3 +12,6 @@ seeding-*/.htpasswd
 
 # Deploy artifact (built locally; do not commit)
 live_static.zip
+
+# Raw Trackwrestling pulls contain student emails/DOBs - never commit or publish
+**/raw_wrestlers.json
