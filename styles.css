@@ -993,19 +993,29 @@ a.home-event-link:focus-visible {
   100% { background-color: transparent; }
 }
 
-/* Phone: stack each bout as winner / over / loser / result (with weight). Desktop unchanged. */
+/* Phone: each bout on two lines: winner (school) over loser (school), then weight + result. Desktop unchanged. */
+.bout-pair { display: contents; }
+.bout-break { display: none; }
 @media (max-width: 640px) {
   ul.bouts li.bout-line {
-    display: grid;
-    grid-template-columns: auto 1fr;
-    justify-content: start;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
     padding: .4rem 0;
   }
-  ul.bouts li.bout-line > span { display: block; }
-  ul.bouts li.bout-line .bout-w   { grid-column: 1 / -1; grid-row: 1; font-weight: 600; }
-  ul.bouts li.bout-line .bout-over { grid-column: 1 / -1; grid-row: 2; padding-left: 1rem; opacity: .8; }
-  ul.bouts li.bout-line .bout-l   { grid-column: 1 / -1; grid-row: 3; }
-  ul.bouts li.bout-line .bout-wt  { grid-column: 1; grid-row: 4; }
-  ul.bouts li.bout-line .bout-res { grid-column: 2; grid-row: 4; }
-  ul.bouts li.bout-line .bout-res { white-space: pre; }
+  ul.bouts li.bout-line .bout-pair { display: block; order: 1; flex: 0 0 100%; max-width: 100%; }
+  ul.bouts li.bout-line .bout-w { font-weight: 600; }
+  ul.bouts li.bout-line .bout-break { display: none; }
+  ul.bouts li.bout-line .bout-wt  { order: 3; white-space: pre; }
+  ul.bouts li.bout-line .bout-res { order: 3; white-space: pre; }
+}
+/* Phone: keep expanded bout details inside the visible width so long lines wrap instead of running off-screen. */
+@media (max-width: 640px) {
+  .expand-row .tournament-panel {
+    position: sticky;
+    left: 0;
+    width: calc(100vw - 2.4rem);
+    max-width: calc(100vw - 2.4rem);
+    box-sizing: border-box;
+  }
 }
