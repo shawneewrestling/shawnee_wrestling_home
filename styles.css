@@ -992,3 +992,20 @@ a.home-event-link:focus-visible {
   0%, 55% { background-color: #fff1a8; }
   100% { background-color: transparent; }
 }
+
+/* Phone: stack each bout as winner / over / loser / result (with weight). Desktop unchanged. */
+@media (max-width: 640px) {
+  ul.bouts li.bout-line {
+    display: grid;
+    grid-template-columns: auto 1fr;
+    justify-content: start;
+    padding: .4rem 0;
+  }
+  ul.bouts li.bout-line > span { display: block; }
+  ul.bouts li.bout-line .bout-w   { grid-column: 1 / -1; grid-row: 1; font-weight: 600; }
+  ul.bouts li.bout-line .bout-over { grid-column: 1 / -1; grid-row: 2; padding-left: 1rem; opacity: .8; }
+  ul.bouts li.bout-line .bout-l   { grid-column: 1 / -1; grid-row: 3; }
+  ul.bouts li.bout-line .bout-wt  { grid-column: 1; grid-row: 4; }
+  ul.bouts li.bout-line .bout-res { grid-column: 2; grid-row: 4; }
+  ul.bouts li.bout-line .bout-res { white-space: pre; }
+}

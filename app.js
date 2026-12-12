@@ -12,7 +12,7 @@
   const SEASONS_INDEX_URL = 'data/seasons/index.json';
   const PLACEHOLDER_PHOTO = 'assets/img/wrestler-silhouette.svg';
 
-  const DATA_VERSION = 'r2627r';
+  const DATA_VERSION = 'r2627s';
   function dataUrl(u) {
     // Cache-bust data JSON so browsers/CDN never serve a prior season's roster
     if (!u || !/\.json(\?|$)/i.test(u)) return u;
@@ -866,7 +866,8 @@
     return score ? `(${score})` : '';
   }
 
-  function boutTwText(b, shawneeWrestler, weight) {
+  // Returns the bout line as text parts so phones can stack them (desktop text is unchanged).
+  function boutTwParts(b, shawneeWrestler, weight) {
     const wt = String(weight || (b && b.weight) || '—');
     const us = shawneeWrestler || '—';
     const usTeam = 'Shawnee';
@@ -874,15 +875,22 @@
     const oppTeam = (b && b.opponent_team) || '—';
     const paren = formatBoutParen(b);
     if (b && (/bye/i.test(String(b.win_type || '')) || /^bye$/i.test(String(b.score || '').trim()))) {
-      return `${wt}: ${us} (${usTeam}) ${paren}`.trim();
+      return { kind: 'bye', weight: wt, us: `${us} (${usTeam})`, result: paren };
     }
     let winner = us, winnerTeam = usTeam, loser = opp, loserTeam = oppTeam;
     if (b && b.result === 'L') {
       winner = opp; winnerTeam = oppTeam; loser = us; loserTeam = usTeam;
     } else if (b && b.result !== 'W') {
-      return `${wt}: ${us} (${usTeam}) vs ${opp} (${oppTeam}) ${paren}`.trim();
+      return { kind: 'vs', weight: wt, us: `${us} (${usTeam})`, opp: `${opp} (${oppTeam})`, result: paren };
     }
-    return `${wt}: ${winner} (${winnerTeam}) over ${loser} (${loserTeam}) ${paren}`.trim();
+    return { kind: 'over', weight: wt, winner: `${winner} (${winnerTeam})`, loser: `${loser} (${loserTeam})`, result: paren };
+  }
+
+  function boutTwText(b, shawneeWrestler, weight) {
+    const p = boutTwParts(b, shawneeWrestler, weight);
+    if (p.kind === 'bye') return `${p.weight}: ${p.us} ${p.result}`.trim();
+    if (p.kind === 'vs') return `${p.weight}: ${p.us} vs ${p.opp} ${p.result}`.trim();
+    return `${p.weight}: ${p.winner} over ${p.loser} ${p.result}`.trim();
   }
 
   function normTeamName(s) {
@@ -901,7 +909,17 @@
   }
 
   function boutLine(b, shawneeWrestler, weight) {
-    return `<li>${esc(boutTwText(b, shawneeWrestler, weight))}</li>`;
+    const p = boutTwParts(b, shawneeWrestler, weight);
+    const sp = (cls, txt) => `<span class="${cls}">${esc(txt)}</span>`;
+    const wt = sp('bout-wt', `${p.weight}: `);
+    const res = p.result ? sp('bout-res', ` ${p.result}`) : '';
+    if (p.kind === 'bye') {
+      return `<li class="bout-line bout-bye">${wt}${sp('bout-w', p.us)}${res}</li>`;
+    }
+    if (p.kind === 'vs') {
+      return `<li class="bout-line bout-vs">${wt}${sp('bout-w', p.us)}${sp('bout-over', ' vs ')}${sp('bout-l', p.opp)}${res}</li>`;
+    }
+    return `<li class="bout-line">${wt}${sp('bout-w', p.winner)}${sp('bout-over', ' over ')}${sp('bout-l', p.loser)}${res}</li>`;
   }
 
   function tournamentPanel(m, data, colspan) {
