@@ -12,7 +12,7 @@
   const SEASONS_INDEX_URL = 'data/seasons/index.json';
   const PLACEHOLDER_PHOTO = 'assets/img/wrestler-silhouette.svg';
 
-  const DATA_VERSION = 'r2627t';
+  const DATA_VERSION = 'r2627u';
   function dataUrl(u) {
     // Cache-bust data JSON so browsers/CDN never serve a prior season's roster
     if (!u || !/\.json(\?|$)/i.test(u)) return u;
@@ -917,9 +917,9 @@
       return `<li class="bout-line bout-bye">${wt}<span class="bout-pair">${sp('bout-w', p.us)}</span><span class="bout-break" aria-hidden="true"></span>${res}</li>`;
     }
     if (p.kind === 'vs') {
-      return `<li class="bout-line bout-vs">${wt}<span class="bout-pair">${sp('bout-w', p.us)}${sp('bout-over', ' vs ')}${sp('bout-l', p.opp)}</span><span class="bout-break" aria-hidden="true"></span>${res}</li>`;
+      return `<li class="bout-line bout-vs">${wt}<span class="bout-pair">${sp('bout-w', p.us)}${sp('bout-over', ' vs ')}</span>${sp('bout-l', p.opp)}<span class="bout-break" aria-hidden="true"></span>${res}</li>`;
     }
-    return `<li class="bout-line">${wt}<span class="bout-pair">${sp('bout-w', p.winner)}${sp('bout-over', ' over ')}${sp('bout-l', p.loser)}</span><span class="bout-break" aria-hidden="true"></span>${res}</li>`;
+    return `<li class="bout-line">${wt}<span class="bout-pair">${sp('bout-w', p.winner)}${sp('bout-over', ' over ')}</span>${sp('bout-l', p.loser)}<span class="bout-break" aria-hidden="true"></span>${res}</li>`;
   }
 
   function tournamentPanel(m, data, colspan) {

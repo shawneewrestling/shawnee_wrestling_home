@@ -993,7 +993,7 @@ a.home-event-link:focus-visible {
   100% { background-color: transparent; }
 }
 
-/* Phone: each bout on two lines: winner (school) over loser (school), then weight + result. Desktop unchanged. */
+/* Phone: each bout on two lines: winner (school) over / loser (school) + weight + result. Desktop unchanged. */
 .bout-pair { display: contents; }
 .bout-break { display: none; }
 @media (max-width: 640px) {
@@ -1006,8 +1006,12 @@ a.home-event-link:focus-visible {
   ul.bouts li.bout-line .bout-pair { display: block; order: 1; flex: 0 0 100%; max-width: 100%; }
   ul.bouts li.bout-line .bout-w { font-weight: 600; }
   ul.bouts li.bout-line .bout-break { display: none; }
-  ul.bouts li.bout-line .bout-wt  { order: 3; white-space: pre; }
-  ul.bouts li.bout-line .bout-res { order: 3; white-space: pre; }
+  ul.bouts li.bout-line .bout-l   { order: 3; }
+  ul.bouts li.bout-line .bout-wt  { order: 4; white-space: pre; }
+  ul.bouts li.bout-line:not(.bout-bye) .bout-wt::before { content: ' '; white-space: pre; }
+  ul.bouts li.bout-line .bout-res { order: 5; white-space: pre; }
+  ul.bouts li.bout-bye .bout-wt  { order: 3; }
+  ul.bouts li.bout-bye .bout-res { order: 4; }
 }
 /* Phone: keep expanded bout details inside the visible width so long lines wrap instead of running off-screen. */
 @media (max-width: 640px) {
