@@ -253,6 +253,19 @@ def player_html(w: Dict[str, Any], ctx: Dict[str, Any]) -> str:
     else:
         prest_block = ""
 
+    ps = (ctx.get("preseed") or {}).get(wid) if wid else None
+    if ps and not is_alumni:
+        def _n(x):
+            x = float(x)
+            return str(int(x)) if x == int(x) else f"{x:g}"
+        prest_block += (
+            '<div class="stat-card prestige">'
+            f'<div class="label">Pre-seed points {esc(ps.get("form_season"))}</div>'
+            f'<div class="value">{_n(ps["total"])}</div>'
+            f'<div class="sub">Prestige {_n(ps["prestige"])} + bouts {_n(ps["caliber_top20"])}</div>'
+            "</div>"
+        )
+
     career_block = ""
     if career.get("show_career") or (
         is_alumni and career.get("career_wins") is not None and (career.get("seasons_on_record") or 0) > 1
@@ -489,7 +502,15 @@ def build_players(
         if row.get("name_key"):
             career_stats_by[row["name_key"]] = row
 
+    preseed = {}
+    _pp = ROOT / "data" / "preseed_2026_27.json"
+    if _pp.exists():
+        _pd = json.loads(_pp.read_text())
+        for _w in _pd.get("wrestlers", []):
+            if _w.get("wrestler_id"):
+                preseed[str(_w["wrestler_id"])] = {**_w, "form_season": _pd.get("form_season")}
     ctx = {
+        "preseed": preseed,
         "assigned": assigned,
         "prestige": prest,
         "prestige_by_name": prest_by_name,

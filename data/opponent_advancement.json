@@ -839988,5 +839988,167 @@
       "reason": "nj.com 500 on D6-120 / D7-144 / D7-150; placers 1-4 from TW captures",
       "applied": 12
     }
-  ]
+  ],
+  "preseed_lookups": {
+    "form_season": "2026-27",
+    "opponent_seasons": [
+      "2025-26",
+      "2024-25",
+      "2023-24"
+    ],
+    "entries": {
+      "dylanadams|winslow": {
+        "opponent": "Dylan Adams",
+        "school": "Winslow",
+        "athlete_id": "ath_dylanadams_clayton",
+        "code": "2v3 in Regions",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "donatopalmisano|bishop eustace": {
+        "opponent": "Donato Palmisano",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "christophersteed|winslow": {
+        "opponent": "Christopher Steed",
+        "school": "Winslow",
+        "athlete_id": "ath_christophersteed_winslow",
+        "code": "Quarters Dis",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "coleshort|bishop eustace": {
+        "opponent": "Cole Short",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "alversecannon|winslow": {
+        "opponent": "Alverse Cannon",
+        "school": "Winslow",
+        "athlete_id": "ath_alversecannon_winslow",
+        "code": "Quarters Dis",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "efraintorres|bishop eustace": {
+        "opponent": "Efrain Torres",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "noahyoung|winslow": {
+        "opponent": "Noah Young",
+        "school": "Winslow",
+        "athlete_id": "ath_noahyoung_winslow",
+        "code": "2v3 in Regions",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "nathansmalls|winslow": {
+        "opponent": "Nathan Smalls",
+        "school": "Winslow",
+        "athlete_id": "ath_nathansmalls_winslow",
+        "code": "D4",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "elijahparham|winslow": {
+        "opponent": "Elijah Parham",
+        "school": "Winslow",
+        "athlete_id": "ath_elijahparham_winslow",
+        "code": "Quarters Dis",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "chasehamilton|winslow": {
+        "opponent": "Chase Hamilton",
+        "school": "Winslow",
+        "athlete_id": "ath_chasehamilton_winslow",
+        "code": "Quarters Dis",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "braedondeangelis|bishop eustace": {
+        "opponent": "Braedon DeAngelis",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "jeremiahford|winslow": {
+        "opponent": "Jeremiah Ford",
+        "school": "Winslow",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "petepelullojr|bishop eustace": {
+        "opponent": "Pete Pelullo Jr.",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "sameretokley|winslow": {
+        "opponent": "Samere Tokley",
+        "school": "Winslow",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "kadenhirsh|bishop eustace": {
+        "opponent": "Kaden Hirsh",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "vincenzobalsamo|bishop eustace": {
+        "opponent": "Vincenzo Balsamo",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "londonbrown|winslow": {
+        "opponent": "London Brown",
+        "school": "Winslow",
+        "athlete_id": "ath_londonbrown_winslow",
+        "code": "Quarters Dis",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      },
+      "judemecoli|bishop eustace": {
+        "opponent": "Jude Mecoli",
+        "school": "Bishop Eustace Prep",
+        "athlete_id": null,
+        "code": "No post-season",
+        "found": false,
+        "note": "not found in opponent_advancement"
+      },
+      "izuchukwuugwuzor|winslow": {
+        "opponent": "Izuchukwu Ugwuzor",
+        "school": "Winslow",
+        "athlete_id": "ath_izuchukwuugwuzor_winslow",
+        "code": "D4",
+        "found": true,
+        "note": "best in ['2025-26', '2024-25', '2023-24']"
+      }
+    }
+  }
 }
